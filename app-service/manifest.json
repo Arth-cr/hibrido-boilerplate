@@ -1,0 +1,41 @@
+{
+  "vendor": "hibrido",
+  "name": "store-locator-service",
+  "version": "0.0.1",
+  "title": "Store Locator Service",
+  "description": "VTEX IO Service for Store Locator - handles store queries, geolocation searches and Master Data integration",
+  "builders": {
+    "node": "6.x",
+    "docs": "0.x"
+  },
+  "scripts": {
+    "postreleasy": "vtex publish --verbose"
+  },
+  "dependencies": {
+    "vtex.api": "1.x"
+  },
+  "policies": [
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "{{account}}.vtexcommercestable.com.br",
+        "path": "/api/dataentities/*"
+      }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "viacep.com.br",
+        "path": "/ws/*"
+      }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/geocode/*"
+      }
+    }
+  ],
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}

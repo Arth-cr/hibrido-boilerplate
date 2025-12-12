@@ -1,0 +1,646 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.paragraph--sellers {
+  max-width: 260px;
+  color: #676873;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 22px;
+  text-align: center;
+}
+@media (max-width: 1080px) {
+  .paragraph--sellers {
+    font-size: 12px;
+    letter-spacing: 0.6px;
+    line-height: 18px !important;
+  }
+}
+
+.strong--sellers {
+  color: #f0f4f7;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 32px;
+  text-transform: uppercase;
+}
+@media (max-width: 1080px) {
+  .strong--sellers {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    line-height: 18px;
+    text-align: center;
+    margin: 8px 0;
+  }
+}
+
+.wrapper--know-about-title .headingLevel1--know-about-title {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 64px;
+}
+@media (max-width: 1080px) {
+  .wrapper--know-about-title .headingLevel1--know-about-title {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+}
+
+.wrapper--know-about {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px;
+  text-align: left;
+  margin-top: 16px;
+}
+
+.container--sellers-popup {
+  background: #f0f4f7;
+  padding: 20px;
+  color: #fff;
+  max-width: 250px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+  text-align: center;
+  visibility: hidden;
+  top: -25px;
+  position: absolute;
+  transition: all 0.25s ease-in-out;
+  z-index: 9999;
+}
+.container--sellers-popup::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  background-color: #f0f4f7;
+  position: absolute;
+  top: -4px;
+  transform: rotate(45deg);
+}
+
+.container--institucional {
+  margin-top: 30px;
+}
+@media (max-width: 1080px) {
+  .container--institucional {
+    margin: 30px 15px;
+  }
+}
+
+.container--indique-e-ganhe {
+  margin-top: 0px;
+}
+@media (max-width: 1080px) {
+  .container--indique-e-ganhe {
+    margin: 0px;
+  }
+}
+
+.container--institucional-title {
+  margin: 0;
+}
+@media (max-width: 1080px) {
+  .container--institucional-title {
+    margin: 0px 15px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .wrapper--institucional-perguntas-frequentes-inst {
+    margin: 0px 15px;
+  }
+}
+
+.paragraph--institucional {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.8px !important;
+  line-height: 25px !important;
+  text-align: left;
+}
+
+.strong--institucional {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px !important;
+  line-height: 28px !important;
+  text-align: left;
+}
+
+.container--institucional-perguntas-frequentes-inst {
+  margin-top: 30px;
+}
+.container--institucional-perguntas-frequentes-inst .paragraph--institucional-perguntas-frequentes-inst {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.8px;
+  line-height: 25px;
+  text-align: left;
+}
+.container--institucional-perguntas-frequentes-inst .paragraph--institucional-perguntas-frequentes-inst .strong--institucional-perguntas-frequentes-inst {
+  color: #f0f4f7;
+}
+
+.container--institucional-breadcrumb {
+  padding: 0 80px;
+}
+.container--institucional-breadcrumb .paragraph,
+.container--institucional-breadcrumb .link--institucional-breadcrumb {
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 24.67px;
+  text-align: left;
+  color: #b3a3a0;
+  text-decoration: none;
+}
+.container--institucional-breadcrumb .paragraph .strong,
+.container--institucional-breadcrumb .link--institucional-breadcrumb .strong {
+  color: #f0f4f7;
+}
+
+.container--lp-text {
+  margin: 20px 0 50px;
+}
+@media (max-width: 1440px) {
+  .container--lp-text {
+    margin: 10px 0 25px;
+  }
+}
+
+.paragraph--lp-text {
+  border-radius: 10px;
+  background-color: #ded4cc;
+  padding: 8px 20px;
+  color: #5b8187;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 21px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: left;
+}
+@media (max-width: 1440px) {
+  .paragraph--lp-text {
+    font-size: 18px;
+  }
+}
+@media (max-width: 1080px) {
+  .paragraph--lp-text {
+    font-size: 16px;
+  }
+}
+
+.container--lp-title {
+  justify-content: center;
+}
+
+.strong--lp-title {
+  font-family: "Montserrat", sans-serif;
+  color: #e1e1e1;
+  font-size: 39px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 57.8px;
+}
+@media (max-width: 1440px) {
+  .strong--lp-title {
+    font-size: 21px;
+    line-height: 32.86px;
+  }
+}
+@media (max-width: 1080px) {
+  .strong--lp-title {
+    font-size: 18px;
+    line-height: 28.86px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .container--lp-warning {
+    justify-content: center;
+  }
+}
+
+.paragraph--lp-warning {
+  font-family: "Montserrat", sans-serif;
+  color: #b7d0d4;
+  font-size: 21px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 34.79px;
+  text-align: left;
+  text-transform: uppercase;
+  border-radius: 8px;
+  background-color: #187d8d;
+  padding: 4px 8px;
+}
+@media (max-width: 1440px) {
+  .paragraph--lp-warning {
+    font-size: 14px;
+  }
+}
+
+.paragraph--lp-group {
+  color: #ded4cc;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+}
+@media (max-width: 1080px) {
+  .paragraph--lp-group {
+    font-size: 12px;
+  }
+}
+
+:global(.vtex-store-link-0-x-link--link-lp-wpp) {
+  text-decoration: none;
+  margin: 30px auto 40px;
+  display: flex;
+}
+@media (max-width: 1440px) {
+  :global(.vtex-store-link-0-x-link--link-lp-wpp) {
+    margin-top: 15px;
+  }
+}
+@media (max-width: 1080px) {
+  :global(.vtex-store-link-0-x-link--link-lp-wpp) {
+    justify-content: center;
+  }
+}
+
+:global(.vtex-store-link-0-x-label--link-lp-wpp) {
+  border-radius: 8px;
+  background-color: #00cb21;
+  padding: 12px 16px;
+  color: #ded4cc;
+  font-family: "Nunito sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: left;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0 12px;
+  width: max-content;
+  margin-top: auto;
+}
+:global(.vtex-store-link-0-x-label--link-lp-wpp)::before {
+  content: "";
+  background: url(assets/images/svgs/lp-wpp-icon.svg) no-repeat center center;
+  background-size: contain;
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+}
+@media (max-width: 1440px) {
+  :global(.vtex-store-link-0-x-label--link-lp-wpp) {
+    padding: 6px 16px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 1080px) {
+  :global(.vtex-store-link-0-x-label--link-lp-wpp) {
+    font-size: 12px;
+  }
+}
+
+.wrapper--not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: column;
+  margin-top: 60px;
+}
+.wrapper--not-found::before {
+  content: "";
+  background: url(assets/images/icons/not-found-icon.png) no-repeat center center;
+  width: 48px;
+  height: 40px;
+  display: block;
+}
+.wrapper--not-found .strong {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+  text-align: center;
+  text-transform: uppercase;
+}
+@media (max-width: 1080px) {
+  .wrapper--not-found .strong {
+    font-size: 18px;
+  }
+}
+.wrapper--not-found .paragraph {
+  color: #676873;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.6px;
+  line-height: 20px;
+  text-align: center;
+  font-size: 18px;
+}
+@media (max-width: 1080px) {
+  .wrapper--not-found .paragraph {
+    font-size: 12px;
+  }
+}
+
+.paragraph--not-found-heading,
+.paragraph--not-found-sub-heading {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.wrapper--not-found-sub-heading {
+  margin: 0 0 30px;
+}
+
+.headingLevel2--institucional {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 40px;
+  text-transform: uppercase;
+  margin: 0 0 40px;
+}
+
+.paragraph--center {
+  text-align: center !important;
+}
+
+.container--how-to-use {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #676873;
+}
+@media (max-width: 1080px) {
+  .container--how-to-use {
+    margin-bottom: 15px;
+  }
+}
+
+.paragraph--how-to-use {
+  max-width: 500px;
+  color: #090a16;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px !important;
+  text-align: center;
+}
+.paragraph--how-to-use::before {
+  content: "Como utilizar";
+  display: block;
+  font-size: 28px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 46px;
+}
+@media (max-width: 1080px) {
+  .paragraph--how-to-use {
+    padding: 30px 20px;
+    font-size: 12px;
+  }
+  .paragraph--how-to-use::before {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+}
+
+:global(.vtex-shelf-1-x-title) {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+}
+@media (max-width: 1080px) {
+  :global(.vtex-shelf-1-x-title) {
+    font-size: 22px;
+    padding-left: 1.5rem;
+  }
+}
+
+.paragraph--ambiente-e-troca-segura-pdp {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 20px !important;
+  display: flex;
+  align-items: center;
+  gap: 0 10px;
+}
+.paragraph--ambiente-e-troca-segura-pdp::before {
+  content: "";
+  display: block;
+  background: url(assets/images/icons/safe.png) no-repeat center center;
+  width: 22px;
+  height: 24px;
+}
+
+.paragraph--troca-gratis-pdp-icon::before {
+  content: "";
+  display: block;
+  background: url(assets/images/icons/devolucao.png) no-repeat center center;
+  width: 24px;
+  height: 24px;
+}
+
+.paragraph--ambiente-seguro-pdp-icon::before {
+  content: "";
+  display: block;
+  background: url(assets/images/icons/safe.png) no-repeat center center;
+  width: 22px;
+  height: 24px;
+}
+
+.container--ambiente-seguro-pdp-icon {
+  margin: 16px auto;
+}
+
+.container--seo {
+  display: none;
+  border-top: 1px solid #dfe3e7;
+  margin-top: 80px;
+}
+@media (min-width: 1080px) {
+  .container--seo {
+    padding: 0 140px !important;
+  }
+}
+
+.wrapper--seo {
+  max-width: 814px;
+  margin: 80px auto;
+}
+.wrapper--seo .paragraph {
+  color: #676873;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px !important;
+  line-height: 24px !important;
+  text-align: center;
+}
+.wrapper--seo .strong {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.link--home-link-breadcrumb {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-decoration: none;
+  margin-right: 5px;
+  text-transform: uppercase;
+}
+
+.paragraph--footer-title {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.8px;
+  line-height: 28px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.container--footer-title {
+  margin-bottom: 14px;
+}
+
+.wrapper--footer-bottom {
+  color: #676873;
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1px;
+  line-height: 16.81px;
+  text-align: left;
+}
+.wrapper--footer-bottom .link--footer-bottom {
+  color: #676873;
+}
+@media (max-width: 1080px) {
+  .wrapper--footer-bottom {
+    text-align: center;
+  }
+}
+
+.wrapper--minicart-default-empty-state {
+  padding: 0 15px;
+}
+.wrapper--minicart-default-empty-state .paragraph {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.8px;
+  line-height: 22px;
+  text-align: center;
+}
+.wrapper--minicart-default-empty-state .paragraph .strong {
+  text-transform: uppercase;
+  color: #f0f4f7;
+  font-size: 18px;
+}
+
+.container--shelf-title {
+  border-top: 1px solid #d6dade;
+  padding: 30px 0;
+  margin: 0 5%;
+}
+
+.paragraph--shelf-title {
+  color: #f0f4f7;
+  font-family: "neuzeit-grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+  text-align: center;
+  text-transform: uppercase;
+}

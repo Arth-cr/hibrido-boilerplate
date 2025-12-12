@@ -1,0 +1,121 @@
+.flexRowContent--product-main {
+  padding: 0 130px;
+  gap: 0 56px;
+
+  margin-bottom: 80px;
+
+  @media (max-width: 1080px) {
+    padding: 0;
+    flex-direction: column;
+    margin-bottom: 80px;
+
+    .stretchChildrenWidth {
+      width: 100% !important;
+    }
+  }
+}
+.flexCol--right-col {
+  max-width: 500px;
+}
+
+.flexRowContent--selector-and-buy-button {
+  gap: 0 16px;
+}
+
+.flexRowContent--selector-and-buy-button {
+  .stretchChildrenWidth:first-child {
+    width: auto !important;
+  }
+  .stretchChildrenWidth:last-child {
+    width: auto !important;
+    flex: 1;
+  }
+  :global(.vtex-button) {
+    border-radius: 0px;
+    background-color: $white-f0f4f7;
+
+    transition: all 0.25s ease-in-out;
+    &:hover {
+      background-color: #090a16;
+    }
+    height: 45px;
+    border: none;
+
+    :global(.vtex-add-to-cart-button-0-x-buttonText) {
+      color: $white-f0f4f7;
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 2.4px;
+      text-align: center;
+    }
+  }
+}
+
+.flexRowContent--how-to-use {
+  padding: 0 80px;
+  gap: 0 16px;
+  margin: 120px 0;
+}
+
+.flexRowContent--breadcrumb {
+  padding: 0 80px;
+  margin: 0 0 30px;
+}
+
+.flexCol--image-and-discount-flag {
+  position: relative;
+}
+@media (max-width: 1080px) {
+  .flexCol--right-col {
+    padding: 0 15px;
+  }
+
+  .flexRowContent--breadcrumb {
+    margin: 0;
+  }
+
+  .flexRowContent--selector-and-buy-button {
+    display: flex;
+  }
+
+  .flexRowContent--how-to-use {
+    padding: 0 15px;
+    margin: 60px 0;
+  }
+
+  .flexRow--mobile-fixed {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 99;
+    :global(.vtex-button) {
+      border-radius: 0;
+      background-color: $white-f0f4f7;
+
+      transition: all 0.25s ease-in-out;
+      &:hover {
+        background-color: #090a16;
+      }
+      height: 45px;
+      border: none;
+
+      :global(.vtex-add-to-cart-button-0-x-buttonText) {
+        color: $white-f0f4f7;
+        font-family: $Montserrat;
+        font-size: 12px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 2.4px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+@media (min-width: 1080px) {
+  .flexRow--mobile-fixed {
+    display: none;
+  }
+}

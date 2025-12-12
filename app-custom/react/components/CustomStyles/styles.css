@@ -1,0 +1,221 @@
+.dn {
+  display: none;
+}
+:global(.render-route-store-home
+    .vtex-flex-layout-0-x-flexRow--header_buttonsContainer) {
+  position: absolute;
+}
+
+:global(.vtex-store-components-3-x-resultsList::-webkit-scrollbar) {
+  width: 2px;
+}
+:global(.vtex-store-components-3-x-resultsList::-webkit-scrollbar-track) {
+  background: #dfe3e7;
+}
+:global(.vtex-store-components-3-x-resultsList::-webkit-scrollbar-thumb) {
+  background: #f0f4f7;
+}
+
+@media (min-width: 1080px) {
+  :global(.vtex-store-components-3-x-resultsList) {
+    background-color: #f0f4f7;
+
+    display: flex;
+    flex-direction: column-reverse;
+    border: none;
+
+    top: 15px;
+    width: 20vw;
+    position: absolute;
+  }
+}
+
+:global(.vtex-store-components-3-x-resultsList.dn),
+:global(.vtex-store-components-3-x-resultsList
+    li:nth-child(2)
+    .vtex-store-components-3-x-resultsItemName),
+:global(.vtex-store-components-3-x-resultsList li:first-child) {
+  display: none !important;
+}
+
+:global(.vtex-store-components-3-x-resultsList
+    li:nth-child(2)
+    .vtex-store-components-3-x-resultsItem) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 40px;
+  background-color: #f0f4f7;
+}
+:global(.vtex-store-components-3-x-resultsList
+    li:nth-child(2)
+    .vtex-store-components-3-x-resultsItemName) {
+  display: none;
+}
+:global(.vtex-store-components-3-x-resultsList
+    li:nth-child(2)
+    .vtex-store-components-3-x-resultsItem::after) {
+  content: 'Ver todos os resultados';
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  text-align: center;
+  text-transform: uppercase;
+  width: 100%;
+}
+
+:global(.vtex-store-components-3-x-resultsList
+    .vtex-store-components-3-x-resultsItem:hover),
+:global(.vtex-store-components-3-x-resultsList
+    .vtex-store-components-3-x-resultsItem) {
+  background: transparent;
+}
+
+:global(.vtex-store-components-3-x-resultsItemImage) {
+  width: 80px !important;
+  height: 100px;
+  object-fit: contain;
+  padding: 8px;
+}
+
+:global(.vtex-store-components-3-x-resultsItemName) {
+  color: #231f20;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 18px;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+:global(.hibrido-adventures-custom-0-x-CollapsibleInfos_text strong) {
+  color: #231f20;
+}
+
+:global(.hibrido-adventures-custom-0-x-CollapsibleInfos
+    .vtex-styleguide-9-x-jsFocusVisible
+    > .flex
+    > div:last-child) {
+  display: none;
+}
+
+@media (max-width: 1080px) {
+  :global(.vtex-store-components-3-x-resultsList) {
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column-reverse;
+    max-height: 76vh !important;
+
+    border: none;
+  }
+}
+
+:global(.vtex-login-2-x-buttonSocial .vtex-button .vtex-button__label svg) {
+  display: none;
+}
+
+:global(.vtex-login-2-x-buttonSocial .vtex-button .vtex-button__label span) {
+  display: none;
+}
+
+:global(.vtex-login-2-x-content--emailVerification
+    .vtex-login-2-x-backButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  text-align: right;
+  color: #676873;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 16.81px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+:global(.vtex-login-2-x-content--emailVerification
+    .vtex-login-2-x-sendButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  display: none;
+}
+:global(.vtex-login-2-x-emailVerification
+    .vtex-login-2-x-sendButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  display: none;
+}
+
+:global(.vtex-login-2-x-content--codeConfirmation
+    .vtex-login-2-x-backButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  text-align: right;
+  font: normal normal normal 11px/20px Usual, sans-serif;
+  letter-spacing: 4.07px;
+  color: #595959;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-transform: uppercase;
+}
+
+:global(.vtex-login-2-x-content--codeConfirmation
+    .vtex-login-2-x-sendButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  display: none;
+}
+
+:global(.vtex-login-2-x-content--emailAndPassword
+    .vtex-login-2-x-backButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  text-align: right;
+  color: #b3a3a0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 16.81px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+:global(.vtex-login-2-x-content--emailAndPassword
+    .vtex-login-2-x-sendButton
+    .vtex-button
+    .vtex-button__label
+    span) {
+  display: none;
+}
+
+:global(.vtex-account) :global(.w-100.mw9.pv7-m.pv9-l.flex) {
+  padding: 1rem 0;
+}
+
+:global(.vtex-flex-layout-0-x-flexColChild--text-lp:nth-child(3)) {
+  background-color: #688b90;
+}
+
+:global(.vtex-rich-text-0-x-strong--footer-bottom a) {
+  color: #676873;
+  text-decoration: none;
+}
+
+:global(.vtex-menu-2-x-menuItem--know-about--isOpen > div.overflow-hidden) {
+  height: auto !important;
+}

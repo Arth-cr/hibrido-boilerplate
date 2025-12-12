@@ -1,0 +1,100 @@
+.flexRowContent--know-about {
+  margin-top: 132px;
+  padding: 60px 0;
+  background: $white-f0f4f7;
+}
+
+.flexRowContent--institucional-ajuda {
+  margin-top: 0px;
+  padding: 0;
+  background: #fff;
+  :global(.vtex-menu-2-x-menuContainer--know-about) {
+    display: flex;
+    @media (max-width: 1080px) {
+      margin: 0 15px;
+    }
+  }
+  :global(.vtex-menu-2-x-menuItem--know-about) {
+    width: 100%;
+    margin: 15px 0;
+    @media (max-width: 1080px) {
+      margin: 0;
+      border-bottom: 1px solid $black-676873;
+      padding: 15px;
+    }
+  }
+  :global(.vtex-rich-text-0-x-wrapper--know-about) {
+    font-size: 16px;
+    color: $black-676873;
+  }
+}
+
+.flexRow--mobile {
+  display: none;
+}
+
+.flexCol--sellers-col {
+  gap: 8px 0;
+  :global(.vtex-store-components-3-x-imageElement) {
+    height: 40px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .flexCol--sellers-col {
+    max-width: 145px;
+  }
+  .flexRow--sellers-home {
+    display: none;
+  }
+  .flexRow--desktop {
+    display: none;
+  }
+
+  .flexRow--mobile {
+    display: flex;
+
+    :global(.vtex-store-components-3-x-container) {
+      width: 100%;
+    }
+  }
+}
+
+.flexColChild--sellers-col {
+  :global(.vtex-store-components-3-x-imageElement) {
+    height: 40px;
+  }
+}
+
+.flexCol--sellers-col {
+  position: relative;
+  &:hover {
+    :global(.vtex-rich-text-0-x-container--sellers-popup) {
+      visibility: visible;
+      top: 104px;
+      z-index: 9999;
+
+      @media (max-width: 1080px) {
+        top: -10px;
+      }
+    }
+  }
+}
+
+.flexColChild--sellers-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flexRowContent--indique-e-ganhe-content-benefits {
+  @media (max-width: 1080px) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px 0;
+    .flexCol--sellers-col {
+      max-width: unset;
+    }
+  }
+}

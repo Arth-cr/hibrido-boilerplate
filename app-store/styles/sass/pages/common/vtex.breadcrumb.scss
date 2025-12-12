@@ -1,0 +1,47 @@
+.homeLink {
+  &::after {
+    content: 'Home';
+    color: $black-231f20;
+    font-weight: 400;
+  }
+
+  .homeIcon {
+    display: none;
+  }
+}
+
+.link,
+.term {
+  color: $white-f0f4f7;
+  font-family: $Montserrat;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 24.67px;
+  text-align: left;
+
+  text-transform: uppercase;
+
+  transition: all 0.25s ease-in-out;
+
+  &:hover {
+    color: #090a16;
+  }
+}
+
+.term {
+  font-weight: 700;
+}
+
+.termArrow,
+.arrow {
+  .caretIcon:first-child {
+    color: $black-231f20;
+    font-weight: 400;
+  }
+  .caretIcon {
+    color: $white-f0f4f7;
+    font-weight: 400;
+  }
+}

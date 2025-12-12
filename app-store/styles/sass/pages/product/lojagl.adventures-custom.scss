@@ -1,0 +1,159 @@
+.CollapsibleInfos {
+  border-top: 1px solid $gray-dfe3e7;
+  margin-top: 30px;
+}
+.CollapsibleInfos_title {
+  color: $white-f0f4f7;
+  font-family: $Montserrat;
+  font-size: 13px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 2.6px;
+  line-height: 24px;
+  text-align: left;
+  text-transform: uppercase;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 12px 0;
+
+  border-bottom: 1px solid $gray-dfe3e7;
+}
+
+.CollapsibleInfos_text {
+  color: $black-676873;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.8px;
+  line-height: 20px;
+  text-align: left;
+}
+
+.ProductBenefitsIcons {
+  display: flex;
+  align-items: flex-end;
+  gap: 0 26px;
+  margin-top: 30px;
+
+  @media (min-width: 1080px) {
+    overflow: auto;
+
+    &::-webkit-scrollbar {
+      height: 4px;
+    }
+    &::-webkit-scrollbar-track {
+      background: $gray-dfe3e7;
+    }
+    &::-webkit-scrollbar-thumb {
+      background: $white-f0f4f7;
+    }
+  }
+
+  justify-content: flex-start;
+
+  .ProductBenefitsIcons_iconContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ProductBenefitsIcons_text {
+    color: $black-090a16;
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0.6px;
+    line-height: 18px;
+    text-align: center;
+  }
+}
+
+.ProductsCardDescription {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 0 80px;
+  margin-top: 60px;
+}
+.ProductsCard_container {
+  display: flex;
+  border-top: 1px solid $gray-dfe3e7;
+  width: 100%;
+  justify-content: space-between;
+
+  .ProductsCard_descriptionName,
+  .ProductsCard_benefitsTitle {
+    color: $white-f0f4f7;
+  }
+
+  .ProductsCard_benefitContainer {
+    border-radius: 8px;
+    background-color: $black-676873;
+
+    @media (max-width: 1080px) {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 1500px) {
+    gap: 0 16px;
+  }
+}
+
+:global(.vtex-flex-layout-0-x-flexColChild--right-col) {
+  .PromoTimer {
+    margin: 30px 0 0;
+    height: auto;
+    padding: 20px;
+    .PromoTimer_title {
+      margin-top: 0;
+    }
+    .PromoTimer_container {
+      flex-direction: column;
+      width: 100% !important;
+    }
+
+    .PromoTimer_button {
+      display: none;
+    }
+  }
+
+  .PromoTimer_timerText {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .PromoTimer_timerContainer {
+    gap: 0 22px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .ProductBenefitsIcons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 0;
+  }
+
+  .ProductsCardDescription {
+    padding: 0 15px;
+    margin-top: 30px;
+
+    .ProductsCard_container {
+      flex-direction: column;
+    }
+  }
+}
+
+:global(.vtex-store-header-2-x-headerRowContainer--header-menu) {
+  .ShippingDiscountLoader {
+    display: none;
+  }
+}

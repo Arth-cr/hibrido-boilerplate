@@ -1,0 +1,382 @@
+.PopupNewsletter {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 99999999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+
+  transition: all 0.22s ease-in-out;
+}
+
+.PopupNewsletter_close {
+  background-color: #f0f4f7;
+  opacity: 0.5;
+  cursor: pointer;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+}
+
+.PopupNewsletter_container {
+  max-width: 690px;
+  width: 100%;
+  height: 370px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+}
+
+.PopupNewsletter_container img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.PopupNewsletter_newsletter {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.PopupNewsletter_newsletter .newsletterForm {
+  flex-direction: column;
+  width: calc(100% - 90px);
+  margin: 0 auto;
+}
+.PopupNewsletter_newsletter .newsletterForm img {
+  height: 25px;
+  object-fit: contain;
+}
+
+.PopupNewsletter :global(.vtex-rich-text-0-x-strong--popup-newsletter:before) {
+  content: '';
+  display: block;
+  width: 37px;
+  height: 38px;
+  margin-right: 10px;
+
+  background: url(./assets/news-icon.svg) no-repeat center center;
+  background-size: contain;
+}
+
+.PopupNewsletter :global(.vtex-rich-text-0-x-strong--popup-newsletter) {
+  display: flex;
+  align-items: center;
+}
+
+.PopupNewsletter
+  :global(.vtex-store-components-3-x-inputGroup--ecan-newsletter-footer
+    .vtex-styleguide-9-x-input) {
+  border-radius: 4px;
+  background-color: #f3f3f3;
+}
+
+.PopupNewsletter
+  :global(.vtex-store-components-3-x-buttonContainer--ecan-newsletter-footer
+    .vtex-button
+    .vtex-button__label) {
+  color: #312e5d;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+}
+
+.PopupNewsletter
+  :global(.vtex-store-components-3-x-buttonContainer--ecan-newsletter-footer
+    .vtex-button) {
+  background-color: #ffffff;
+  border: 1px solid #312e5d;
+}
+
+.PopupNewsletter_newsletterSucess {
+  flex-direction: column;
+}
+
+.PopupNewsletter_newsletter .PopupNewsletter_closeButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  background: url(./assets/close-icon.svg) no-repeat center center;
+
+  width: 10px;
+  height: 10px;
+
+  background-color: transparent;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+}
+
+.PopupNewsletter :global(.vtex-flex-layout-0-x-flexCol--newsletter) {
+  max-width: 325px;
+}
+
+:global(.vtex-store-components-3-x-inputGroup--ecan-newsletter-footer
+    .vtex-input:focus
+    + .vtex-store-components-3-x-buttonContainer--ecan-newsletter-footer) {
+  background-color: yellow;
+}
+
+.displayNone {
+  display: none !important;
+}
+
+@media (max-width: 1025px) {
+  .PopupNewsletter_container {
+    width: 325px;
+    max-width: none;
+    padding: 6px;
+  }
+  .PopupNewsletter_newsletter {
+    width: 325px;
+    max-width: none;
+  }
+}
+
+.PopupNewsletter_newsletter .newsletterForm {
+  height: 100%;
+  justify-content: center;
+  position: relative;
+}
+
+.PopupNewsletter_newsletter .newsletterForm .textPopup,
+.PopupNewsletter_newsletter .defaultErrorMessage {
+  color: #231f20;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.PopupNewsletter_newsletter .textPopup {
+  margin-bottom: 20px;
+}
+.PopupNewsletter_newsletter .newsletterForm .textPopup b {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.PopupNewsletter_newsletter .newsletterForm span,
+.PopupNewsletter_newsletter .SucessContainer span {
+  color: #000000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 24px;
+  text-align: center;
+
+  position: absolute;
+  bottom: -66px;
+}
+
+.PopupNewsletter_newsletter .SucessContainer span {
+  width: max-content;
+  left: -40px;
+}
+
+.PopupNewsletter_newsletter .SucessContainer h2 {
+  text-align: center;
+  font: normal normal normal 16px/32px 'Montserrat', sans-serif;
+  letter-spacing: 5.92px;
+  color: #000000;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.PopupNewsletter_newsletter .SucessContainer div {
+  text-align: center;
+  font: normal normal 300 12px/18px 'Montserrat', sans-serif;
+  letter-spacing: 0.6px;
+  color: #595959;
+}
+
+.PopupNewsletter_newsletter .SucessContainer div b {
+  font: normal normal normal 12px/18px 'Montserrat', sans-serif;
+  letter-spacing: 0.6px;
+  color: #000000;
+}
+
+.PopupNewsletter_newsletter .emailInputContainer,
+.PopupNewsletter_newsletter .nameInputContainer {
+  width: 100%;
+  max-width: 630px;
+}
+.PopupNewsletter_newsletter .nameInputContainer :global(.vtex-input__error),
+.PopupNewsletter_newsletter .emailInputContainer :global(.vtex-input__error) {
+  position: absolute;
+  left: 38%;
+}
+.PopupNewsletter_newsletter
+  .nameInputContainer
+  :global(.vtex-input:has(.vtex-input__error) .vtex-input-prefix__group),
+.PopupNewsletter_newsletter
+  .emailInputContainer
+  :global(.vtex-input:has(.vtex-input__error) .vtex-input-prefix__group) {
+  border-color: red !important;
+}
+.PopupNewsletter_newsletter
+  .nameInputContainer
+  :global(.vtex-styleguide-9-x-input),
+.PopupNewsletter_newsletter
+  .emailInputContainer
+  :global(.vtex-styleguide-9-x-input) {
+  background: white;
+  color: #231f20 !important;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.3px;
+  line-height: 8.31px;
+  text-align: left;
+}
+.PopupNewsletter_newsletter
+  .nameInputContainer
+  :global(.vtex-input-prefix__group),
+.PopupNewsletter_newsletter
+  .emailInputContainer
+  :global(.vtex-input-prefix__group) {
+  height: 40px;
+  border: 1px solid #dfe3e7;
+  width: 100%;
+}
+.PopupNewsletter_newsletter
+  .nameInputContainer
+  :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder,
+.PopupNewsletter_newsletter
+  .emailInputContainer
+  :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder {
+  color: #b3a3a0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.3px;
+  line-height: 8.31px;
+  text-align: left;
+}
+
+.PopupNewsletter_newsletter .formSubmitContainer {
+  width: 100%;
+}
+.PopupNewsletter_newsletter .formSubmitContainer :global(.vtex-button) {
+  height: 40px;
+  background: transparent;
+
+  border: 1px solid #f0f4f7;
+  border-radius: 0;
+  transition: all 0.25s ease;
+}
+
+.PopupNewsletter_newsletter .formSubmitContainer :global(.vtex-button):hover {
+  background: #f0f4f7;
+}
+
+.PopupNewsletter_newsletter
+  .formSubmitContainer
+  :global(.vtex-button):hover
+  :global(.vtex-button__label) {
+  color: #fff;
+}
+
+.PopupNewsletter_newsletter .formSubmitContainer :global(.vtex-button__label) {
+  color: #f0f4f7;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 8.31px;
+  text-align: left;
+  text-align: center;
+
+  transition: all 0.25s ease;
+}
+
+.PopupNewsletter_newsletter .formSubmitContainer :global(.vtex-button) {
+  width: 100%;
+}
+
+.PopupNewsletter_newsletter .SucessContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.PopupNewsletter_newsletter .SucessContainer img {
+  position: absolute;
+  top: -100px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.PopupNewsletter_newsletter .SucessContainer div {
+  color: #231f20;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.PopupNewsletter_newsletter .PopupNewsletter_closeSucessButton {
+  width: 85%;
+  height: 40px;
+  background-color: #f0f4f7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.2px;
+  line-height: 8.31px;
+  text-align: left;
+  text-transform: uppercase;
+
+  margin-top: 20px;
+
+  cursor: pointer;
+}
+
+@media (max-width: 1080px) {
+  .PopupNewsletter_newsletter .newsletterForm {
+    width: 100%;
+    margin: 0 5px;
+  }
+}

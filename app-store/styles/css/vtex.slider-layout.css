@@ -1,0 +1,131 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.paginationDotsContainer--carousel {
+  bottom: 15px;
+}
+@media (max-width: 1080px) {
+  .paginationDotsContainer--carousel {
+    gap: 0 7px;
+  }
+}
+
+.paginationDot--carousel {
+  width: 7px !important;
+  height: 7px !important;
+  background-color: #fff9f2;
+  opacity: 0.5;
+}
+
+.videoContainer--carousel {
+  width: 100%;
+  height: 100%;
+}
+.videoContainer--carousel .videoElement--carousel {
+  width: 100%;
+  height: 100%;
+}
+
+.paginationDot--carousel--isActive {
+  opacity: 1;
+}
+
+.sliderLayoutContainer--sellers {
+  margin: 50px 0;
+}
+
+.paginationDotsContainer--sellers {
+  bottom: -25px;
+  gap: 0 7px;
+}
+.paginationDotsContainer--sellers .paginationDot--sellers {
+  background-color: #dfe3e7;
+  opacity: 1;
+  width: 7px !important;
+  height: 7px !important;
+}
+.paginationDotsContainer--sellers .paginationDot--isActive {
+  background-color: #090a16;
+}
+
+.sliderLayoutContainer--shelf {
+  margin: 0 auto 30px;
+  max-width: 90%;
+}
+
+@media (min-width: 1080px) {
+  .sliderLayoutContainer--sellers {
+    display: none;
+  }
+}
+.sliderLeftArrow--shelf :global(.vtex-shelf-1-x-caretIcon),
+:global(.vtex-shelf-1-x-arrowLeft) :global(.vtex-shelf-1-x-caretIcon) {
+  display: none;
+}
+.sliderLeftArrow--shelf .caretIcon,
+:global(.vtex-shelf-1-x-arrowLeft) .caretIcon {
+  display: none;
+}
+.sliderLeftArrow--shelf::after,
+:global(.vtex-shelf-1-x-arrowLeft)::after {
+  content: "";
+  display: block;
+  background: url(assets/images/svgs/arrow-shelf-l.svg) no-repeat center center;
+  width: 35px;
+  height: 35px;
+  transition: opacity 0.25s ease-in-out;
+}
+.sliderLeftArrow--shelf:disabled::after,
+:global(.vtex-shelf-1-x-arrowLeft):disabled::after {
+  opacity: 0.3;
+}
+
+.sliderRightArrow--shelf :global(.vtex-shelf-1-x-caretIcon),
+:global(.vtex-shelf-1-x-arrowRight) :global(.vtex-shelf-1-x-caretIcon) {
+  display: none;
+}
+.sliderRightArrow--shelf .caretIcon,
+:global(.vtex-shelf-1-x-arrowRight) .caretIcon {
+  display: none;
+}
+.sliderRightArrow--shelf::after,
+:global(.vtex-shelf-1-x-arrowRight)::after {
+  content: "";
+  display: block;
+  background: url(assets/images/svgs/arrow-shelf-r.svg) no-repeat center center;
+  width: 35px;
+  height: 35px;
+  transition: opacity 0.25s ease-in-out;
+}
+.sliderRightArrow--shelf:disabled::after,
+:global(.vtex-shelf-1-x-arrowRight):disabled::after {
+  opacity: 0.3;
+}
+
+:global(.vtex-slider-0-x-dotsContainer) {
+  display: none;
+}
+
+.paginationDotsContainer--shelf {
+  margin: 0 15%;
+  background-color: #dfe3e7;
+  border-radius: 606px;
+  height: 6px !important;
+  bottom: -25px;
+}
+.paginationDotsContainer--shelf .paginationDot--shelf {
+  background: transparent;
+  width: 100% !important;
+  height: 6px !important;
+  max-width: 120px;
+  padding: 0;
+}
+.paginationDotsContainer--shelf .paginationDot--shelf--isActive {
+  border-radius: 606px;
+  background-color: #090a16;
+}
+
+.slide--shelf :global(.vtex-product-summary-2-x-element) {
+  justify-content: space-between;
+}

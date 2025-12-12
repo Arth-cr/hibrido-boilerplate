@@ -1,0 +1,248 @@
+:global(.vtex-account__page) {
+  :global(.vtex-list-context-0-x-list) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 25px;
+    justify-content: flex-start;
+
+    :global(.vtex-list-context-0-x-item) {
+      max-width: 260px;
+      margin: 0;
+      list-style: none;
+    }
+  }
+
+  :global(.vtex-button) {
+    background: none !important;
+    border: none !important;
+
+    :global(.vtex-button__label) {
+      color: #f0f4f7;
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 1.2px;
+      line-height: 22px;
+      text-align: left;
+      padding: 0;
+      text-decoration: underline;
+    }
+  }
+}
+
+:global(.vtex-account_menu-link),
+.menuLink {
+  color: #231f20;
+  font-family: Montserrat;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: 21px;
+  text-align: left;
+  text-transform: uppercase;
+  padding: 12px 0px;
+  margin: 0;
+  border: none;
+  text-transform: none;
+}
+
+.menu {
+  width: 25%;
+}
+
+.menuLinks {
+  :global(.b--action-primary) {
+    border: none;
+  }
+  :global(.c-on-base) {
+    color: #f0f4f7;
+    font-family: $Montserrat;
+    font-size: 13px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0.65px;
+    line-height: 21px;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    padding: 12px 0px;
+    margin: 0;
+    border: none;
+
+    text-transform: none;
+  }
+}
+
+.profile {
+  .profileBoxContainer {
+    .boxContainer {
+      border-radius: 8px;
+      border: 1px solid #dfe3e7;
+      padding: 30px;
+    }
+  }
+
+  .newsletterBoxContainer {
+    .boxContainer {
+      border-radius: 8px;
+      border: 1px solid #dfe3e7;
+      padding: 30px;
+
+      .boxContainerBody {
+        padding: 0;
+      }
+    }
+
+    .newsletterContainerTitle {
+      color: #f0f4f7;
+      font-family: $Montserrat;
+      font-size: 18px;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 1.8px;
+      line-height: normal;
+      text-align: left;
+      text-transform: uppercase;
+    }
+  }
+  .boxContainerBody {
+    padding: 0;
+  }
+  :global(.vtex-checkbox__inner-container) {
+    border: 1px solid #f0f4f7;
+    border-radius: 50%;
+    background: $white;
+  }
+  :global(.vtex__icon-check) {
+    width: 9px;
+    height: 9px;
+    background: #f0f4f7;
+    border-radius: 50%;
+  }
+}
+
+:global(.vtex-pageHeader__container) {
+  padding: 0.8rem;
+
+  :global(.c-on-base) {
+    margin: 0;
+  }
+}
+:global(.vtex-pageHeader__title) {
+  display: block;
+  color: #f0f4f7;
+  font-family: $Montserrat;
+  font-size: 24px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: normal;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.dataEntryLabel,
+.newsletterBoxContainer :global(.vtex-checkbox__label) {
+  color: #f0f4f7;
+  font-family: $Montserrat;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: normal;
+  text-align: left;
+}
+
+.newsletterBoxContainer :global(.vtex-checkbox__label) {
+  color: #231f20;
+}
+
+.dataEntryChildren,
+.newsletterContainerMessage {
+  color: #231f20;
+  font-family: $Montserrat;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: normal;
+  text-align: left;
+}
+
+.boxContainerFooter {
+  justify-content: flex-end;
+  padding: 0;
+}
+
+:global(.vtex-my-authentication-1-x-box_container) {
+  border: none;
+
+  padding-bottom: 10px;
+}
+
+:global(.vtex_my-authentication_box_footer) {
+  padding: 0;
+}
+:global(.vtex-my-authentication-1-x-box_content) {
+  padding: 0;
+
+  :global(.vtex_my-authentication_maskedPassword_title),
+  :global(.vtex_my-authentication_loginSessionsBox_title) {
+    font: normal normal normal 12px/14px $Montserrat;
+    letter-spacing: 0.6px;
+    color: #f0f4f7;
+  }
+
+  :global(.vtex_my-authentication_maskedPassword_content),
+  :global(.vtex_my-authentication_loginSessionsBox_content) {
+    font: normal normal 300 12px/14px $Montserrat;
+    letter-spacing: 0.6px;
+  }
+}
+
+:global(.vtex-account__page-body .t-heading-4) {
+  font: normal normal normal 16px/19px $Montserrat;
+  letter-spacing: 0.6px;
+  color: #f0f4f7;
+
+  :global(.c-on-base) {
+    color: #f0f4f7;
+  }
+}
+
+.userInfo {
+  .userGreeting {
+    color: #f0f4f7;
+    font-family: $Montserrat;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0.7px;
+    line-height: normal;
+    text-align: left;
+  }
+
+  .userName {
+    color: #f0f4f7;
+    font-family: $Montserrat;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0.7px;
+    line-height: normal;
+    text-align: left;
+  }
+}
+
+:global(.vtex-my-orders-app-3-x-cancelBtn) {
+  display: none !important;
+}
+
+:global(.vtex-account__order-details) {
+  :global(.db.pv2.c-link.hover-c-link.link),
+  :global(.input-reset) {
+    display: none;
+  }
+}

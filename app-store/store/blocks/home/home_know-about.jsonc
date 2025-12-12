@@ -1,0 +1,481 @@
+{
+  "flex-layout.row#know-about": {
+    "children": ["flex-layout.col#know-about"],
+    "props": {
+      "blockClass": ["know-about", "desktop"]
+    }
+  },
+  "flex-layout.col#know-about": {
+    "children": ["rich-text#know-about-title", "vtex.menu@2.x:menu#know-about"],
+    "props": {
+      "blockClass": "know-about"
+    }
+  },
+  "rich-text#know-about-title": {
+    "props": {
+      "text": "# PERGUNTAS FREQUENTES",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about-title"
+    }
+  },
+  "vtex.menu@2.x:menu#know-about": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "know-about"
+    },
+    "children": [
+      "menu-item#know-about-1",
+      "menu-item#know-about-6",
+      "menu-item#know-about-2",
+      "menu-item#know-about-7",
+      "menu-item#know-about-3",
+      "menu-item#know-about-8",
+      "menu-item#know-about-4",
+      "menu-item#know-about-9",
+      "menu-item#know-about-5",
+      "menu-item#know-about-10"
+    ]
+  },
+
+  "flex-layout.row#know-about-mobile": {
+    "children": ["flex-layout.col#know-about-mobile"],
+    "props": {
+      "blockClass": ["know-about", "mobile"]
+    }
+  },
+  "flex-layout.col#know-about-mobile": {
+    "children": [
+      "rich-text#know-about-title",
+      "vtex.menu@2.x:menu#know-about-mobile"
+    ],
+    "props": {
+      "blockClass": "know-about"
+    }
+  },
+  "vtex.menu@2.x:menu#know-about-mobile": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "know-about"
+    },
+    "children": [
+      "menu-item#know-about-1",
+      "menu-item#know-about-2",
+      "menu-item#know-about-3",
+      "menu-item#know-about-4",
+      "menu-item#know-about-5",
+      "menu-item#know-about-6",
+      "menu-item#know-about-7",
+      "menu-item#know-about-8",
+      "menu-item#know-about-9",
+      "menu-item#know-about-10"
+    ]
+  },
+  "menu-item#know-about-1": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-1",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "1. Quais são as formas de pagamento disponíveis?",
+        "text": "1. Quais são as formas de pagamento disponíveis?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-1"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-1": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-1"]
+  },
+  "vtex.menu@2.x:menu#know-about-1": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-1"]
+  },
+  "rich-text#know-about-1": {
+    "props": {
+      "text": "Os meios de pagamentos aceitos são Cartão de crédito e PIX. Os pagamentos via cartão de crédito podem ser parcelados.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-2": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-2",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "2. Posso pagar com mais de um cartão?",
+        "text": "2. Posso pagar com mais de um cartão?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-2"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-2": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-2"]
+  },
+  "vtex.menu@2.x:menu#know-about-2": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-2"]
+  },
+  "rich-text#know-about-2": {
+    "props": {
+      "text": "Qualquer compra pode ser paga com até 2 cartões de crédito.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-3": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-3",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "3. Como faço para utilizar meu cupom de desconto?",
+        "text": "3. Como faço para utilizar meu cupom de desconto?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-3"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-3": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-3"]
+  },
+  "vtex.menu@2.x:menu#know-about-3": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-3"]
+  },
+  "rich-text#know-about-3": {
+    "props": {
+      "text": "Depois de colocar um produto no carrinho, prossiga para finalizar sua compra.<br> Na próxima tela, preencha o código do cupom no campo correspondente e os valores para pagamento serão atualizados automaticamente.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-4": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-4",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "4. Ainda não recebi meu pedido, o que fazer?",
+        "text": "4. Ainda não recebi meu pedido, o que fazer?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-4"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-4": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-4"]
+  },
+  "vtex.menu@2.x:menu#know-about-4": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-4"]
+  },
+  "rich-text#know-about-4": {
+    "props": {
+      "text": "Se você não recebeu sua compra, confirme a previsão de entrega em “Meus Pedidos” <br> No rastreamento do pedido é possível consultar se a entrega foi realizada ou se houve algum imprevisto e sua entrega foi adiada.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-5": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-5",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "5. Qual é o prazo de entrega do meu pedido?",
+        "text": "5. Qual é o prazo de entrega do meu pedido?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-5"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-5": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-5"]
+  },
+  "vtex.menu@2.x:menu#know-about-5": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-5"]
+  },
+  "rich-text#know-about-5": {
+    "props": {
+      "text": "Você consegue ver os prazos e os tipos de entrega no seu carrinho de compras.<br>Insira o seu CEP e clique em Calcular. Você verá as opções de entrega e poderá escolher a opção que se encaixa melhor ao seu pedido.<br>Não se esqueça! A data da entrega começa a contar a partir da confirmação de pagamento do seu pedido pela instituição financeira.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-6": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-6",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "6. Posso alterar o endereço de entrega?",
+        "text": "6. Posso alterar o endereço de entrega?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-6"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-6": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-6"]
+  },
+  "vtex.menu@2.x:menu#know-about-6": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-6"]
+  },
+  "rich-text#know-about-6": {
+    "props": {
+      "text": "Não é possível alterar ou corrigir o endereço depois que o pedido é finalizado.<br>Se você quiser alterar o endereço de entrega e o produto ainda não tiver sido enviado, solicite o cancelamento e faça o pedido novamente.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-7": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-7",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "7. Como funciona o programa de indicação?",
+        "text": "7. Como funciona o programa de indicação?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-7"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-7": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-7"]
+  },
+  "vtex.menu@2.x:menu#know-about-7": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-7"]
+  },
+  "rich-text#know-about-7": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-8": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-8",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "8. Indiquei alguém, como e quando posso resgatar minha recompensa?",
+        "text": "8. Indiquei alguém, como e quando posso resgatar minha recompensa?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-8"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-8": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-8"]
+  },
+  "vtex.menu@2.x:menu#know-about-8": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-8"]
+  },
+  "rich-text#know-about-8": {
+    "props": {
+      "text": "Através da sua Chave PIX cadastrada.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-9": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-9",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "9. Quantas recompensas posso receber, e elas são cumulativas?",
+        "text": "9. Quantas recompensas posso receber, e elas são cumulativas?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-9"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-9": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-9"]
+  },
+  "vtex.menu@2.x:menu#know-about-9": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-9"]
+  },
+  "rich-text#know-about-9": {
+    "props": {
+      "text": "O valor mínimo para cada retirada é de R$30,00. O valor fica disponível para você após 30 dias.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  },
+
+  //////////////////////////////////////////////////////
+
+  "menu-item#know-about-10": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "know-about-10",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "10. Onde posso acompanhar o status de minhas recompensas?",
+        "text": "10. Onde posso acompanhar o status de minhas recompensas?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#know-about-10"]
+  },
+  "vtex.menu@2.x:submenu.accordion#know-about-10": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#know-about-10"]
+  },
+  "vtex.menu@2.x:menu#know-about-10": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#know-about-10"]
+  },
+  "rich-text#know-about-10": {
+    "props": {
+      "text": "Através do site BrandLovrs <a href='https://webapp.brandlovrs.com/auth/login' target='_blank'>https://webapp.brandlovrs.com/auth/login</a>",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "know-about"
+    }
+  }
+}

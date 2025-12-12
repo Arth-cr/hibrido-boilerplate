@@ -1,0 +1,41 @@
+{
+  "store.storelocator": {
+    "blocks": [
+      "flex-layout.row#storelocator-header",
+      "flex-layout.row#storelocator-content"
+    ]
+  },
+  "flex-layout.row#storelocator-header": {
+    "children": ["flex-layout.col#storelocator-title"],
+    "props": {
+      "blockClass": "storelocator-header"
+    }
+  },
+  "flex-layout.col#storelocator-title": {
+    "children": ["rich-text#storelocator-title"],
+    "props": {
+      "width": "100%"
+    }
+  },
+  "rich-text#storelocator-title": {
+    "props": {
+      "text": "# Nossas Lojas",
+      "blockClass": "storelocator-title"
+    }
+  },
+  "flex-layout.row#storelocator-content": {
+    "children": ["store-locator#main"],
+    "props": {
+      "blockClass": "storelocator-content"
+    }
+  },
+  "store-locator#main": {
+    "props": {
+      "googleMapsApiKey": "",
+      "defaultLat": -23.5505,
+      "defaultLng": -46.6333,
+      "defaultZoom": 10
+    }
+  }
+}
+

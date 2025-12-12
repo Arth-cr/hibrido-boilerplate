@@ -1,0 +1,36 @@
+{
+  "institucional-nav": {
+    "props": {
+      "links": [
+        {
+          "href": "/quem-somos",
+          "title": "Quem Somos"
+        },
+        {
+          "href": "/indique-e-ganhe",
+          "title": "Indique e ganhe"
+        },
+        {
+          "href": "/termos-e-condicoes",
+          "title": "Termos e Condições"
+        },
+        {
+          "href": "/trocas-e-devolucoes",
+          "title": "Devolução e Troca"
+        },
+        {
+          "href": "/politica-de-cookies",
+          "title": "Política de Cookies"
+        },
+        {
+          "href": "/ajuda",
+          "title": "ajuda"
+        },
+        {
+          "href": "/privacidade",
+          "title": "Política de Privacidade"
+        }
+      ]
+    }
+  }
+}

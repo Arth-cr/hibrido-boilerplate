@@ -1,0 +1,13 @@
+{
+  "store.custom#privacidade": {
+    "blocks": ["rich-text#institucional-1"]
+  },
+  "rich-text#institucional-1": {
+    "props": {
+      "text": "PRIVACIDADE",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1"
+    }
+  }
+}

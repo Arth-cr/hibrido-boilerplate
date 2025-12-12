@@ -1,0 +1,6 @@
+.openIconContainer {
+  padding: 0;
+}
+.openIconContainer :global(.vtex-button) {
+  min-height: unset;
+}

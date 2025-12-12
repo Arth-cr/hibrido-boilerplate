@@ -1,0 +1,56 @@
+{
+  "store.custom#blank": {
+    "blocks": ["flex-layout.row#blank-page"]
+  },
+  "flex-layout.row#blank-page": {
+    "children": ["flex-layout.col#blank"],
+    "props": {
+      "blockClass": ["institucional-container", "blank"]
+    }
+  },
+  "flex-layout.col#blank": {
+    "children": [
+      "list-context.image-list#blank",
+      "rich-text#blank",
+      "rich-text#blank-text",
+      "link#blank"
+    ],
+    "props": {
+      "width": "70%",
+      "rowGap": 0
+    }
+  },
+  "list-context.image-list#blank": {
+    "children": ["slider-layout#default"],
+    "props": {
+      "height": "auto",
+      "images": [
+        {
+          "image": "assets/images/institucional/institucional-quem-somos.png",
+          "mobileImage": "assets/images/department/banner-departamento-mobile.png",
+          "description": "Categoria"
+        }
+      ]
+    }
+  },
+  "rich-text#blank": {
+    "props": {
+      "blockClass": "institucional",
+      "text": "**COMO USAR**"
+    }
+  },
+  "rich-text#blank-text": {
+    "props": {
+      "blockClass": "institucional-perguntas-frequentes-inst",
+      "text": ""
+    }
+  },
+  "link#blank": {
+    "props": {
+      "href": "/desodorante-colonia-embaixador-100ml-volume-da-unidade-100-ml/p",
+      "label": "Garanta já o seu",
+      "blockClass": "blank-button",
+      "target": "_blank"
+    }
+  }
+}

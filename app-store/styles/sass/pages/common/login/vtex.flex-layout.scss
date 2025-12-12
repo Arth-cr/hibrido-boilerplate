@@ -1,0 +1,41 @@
+.flexRowContent--login-page {
+  height: 100vh;
+  background: url(assets/images/login/bg-login-desktop.png) no-repeat center
+    center;
+  background-size: cover;
+  .flexCol--login-page-logo {
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  @media (max-width: 1080px) {
+    background: url(assets/images/login/bg-login-mobile.png) no-repeat center;
+    background-size: cover;
+
+    .stretchChildrenWidth {
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+  }
+}
+
+.flexColChild--login-page-logo:first-child {
+  padding: 0;
+  width: 345px;
+  border-radius: 8px;
+  position: relative;
+
+  :global(.vtex-store-components-3-x-imageElementLink--icon-close) {
+    display: flex;
+    justify-content: flex-end;
+    position: absolute;
+    top: 12px;
+    z-index: 9;
+    right: 12px;
+    width: 14px;
+    height: 14px;
+    padding: 0;
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "vtex.menu@2.x:menu#sobre": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "rich-text#sobre",
+      "menu-item#quem-somos",
+      // "menu-item#blog",
+      "menu-item#indique-e-ganhe"
+    ]
+  },
+  "rich-text#sobre": {
+    "props": {
+      "text": "Sobre Gl",
+      "blockClass": "footer-title"
+    }
+  },
+
+  "menu-item#quem-somos": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-sobre",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Quem Somos",
+        "text": "Quem Somos",
+        "href": "/quem-somos",
+        "noFollow": false
+      }
+    }
+  },
+
+  "menu-item#blog": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-sobre",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Blog",
+        "text": "Blog",
+        "href": "/blog",
+        "noFollow": false
+      }
+    }
+  },
+
+  "menu-item#indique-e-ganhe": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-sobre",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Indique e Ganhe",
+        "text": "Indique e Ganhe",
+        "href": "/indique-e-ganhe",
+        "noFollow": false
+      }
+    }
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "vtex.menu@2.x:menu#compras-footer": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "rich-text#compras-footer",
+      "menu-item#termos-e-condicoes",
+      "menu-item#devolucao-e-troca",
+      "menu-item#politica-de-cookies"
+    ]
+  },
+  "rich-text#compras-footer": {
+    "props": {
+      "text": "Compras",
+      "blockClass": "footer-title"
+    }
+  },
+  "menu-item#termos-e-condicoes": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-compras",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "/termos-e-condicoes",
+        "noFollow": false,
+        "tagTitle": "Termos e Condições",
+        "text": "Termos e Condições"
+      }
+    }
+  },
+
+  "menu-item#devolucao-e-troca": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-compras",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "/trocas-e-devolucoes",
+        "noFollow": false,
+        "tagTitle": "Devolução e Troca",
+        "text": "Devolução e Troca"
+      }
+    }
+  },
+
+  "menu-item#politica-de-cookies": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-compras",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "/politica-de-cookies",
+        "noFollow": false,
+        "tagTitle": "Política de Cookies",
+        "text": "Política de Cookies"
+      }
+    }
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "vtex.menu@2.x:menu#contato": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "rich-text#contato-footer",
+      "menu-item#ajuda",
+      "menu-item#politica-de-privacidade",
+      "menu-item#instagram"
+    ]
+  },
+  "rich-text#contato-footer": {
+    "props": {
+      "text": "Contato",
+      "blockClass": "footer-title"
+    }
+  },
+  "menu-item#ajuda": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-ajuda",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "/ajuda",
+        "noFollow": false,
+        "tagTitle": "Ajuda",
+        "text": "Ajuda"
+      }
+    }
+  },
+  "menu-item#politica-de-privacidade": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-ajuda",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "/privacidade",
+        "noFollow": false,
+        "tagTitle": "Política de Privacidade",
+        "text": "Política de Privacidade"
+      }
+    }
+  },
+  "menu-item#instagram": {
+    "props": {
+      "blockClass": ["footer-menu-item", "footer-menu-title"],
+      "id": "menu-item-ajuda",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "external",
+        "href": "https://www.instagram.com",
+        "noFollow": true,
+        "tagTitle": "Instagram",
+        "text": "Instagram"
+      }
+    }
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "vtex.menu@2.x:menu#pagamentos": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "rich-text#formas-de-pagamentos",
+      "flex-layout.row#pagamentos-footer"
+    ]
+  },
+  "rich-text#formas-de-pagamentos": {
+    "props": {
+      "text": "Formas de Pagamentos",
+      "blockClass": "footer-title"
+    }
+  },
+  "flex-layout.row#pagamentos-footer": {
+    "children": [
+      "image#card-footer",
+      // "image#boleto-footer",
+      "image#pix-footer"
+    ],
+    "props": {
+      "blockClass": "icons-footer"
+    }
+  },
+  "image#card-footer": {
+    "props": {
+      "src": "assets/images/icons/icon-card-footer.png",
+      "maxHeight": 44
+    }
+  },
+
+  "image#pix-footer": {
+    "props": {
+      "src": "assets/images/icons/icon-pix-footer.png",
+      "maxHeight": 35
+    }
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "vtex.menu@2.x:menu#redes-sociais": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "rich-text#redes-sociais",
+      "flex-layout.row#redes-sociais-footer"
+    ]
+  },
+  "rich-text#redes-sociais": {
+    "props": {
+      "text": "Redes Sociais",
+      "blockClass": "footer-title"
+    }
+  },
+  "flex-layout.row#redes-sociais-footer": {
+    "children": ["image#insta-footer", "image#ttk-footer", "image#tw-footer"],
+    "props": {
+      "blockClass": "icons-footer"
+    }
+  },
+  "image#tw-footer": {
+    "props": {
+      "src": "assets/images/svgs/icon-twitter-footer.svg",
+      "maxHeight": 24,
+      "link": {
+        "url": "https://twitter.com/gl_clube",
+        "newTab": true
+      }
+    }
+  },
+  "image#ttk-footer": {
+    "props": {
+      "src": "assets/images/svgs/icon-tiktok-footer.svg",
+      "maxHeight": 24,
+      "link": {
+        "url": "https://www.tiktok.com/@clubegl",
+        "newTab": true
+      }
+    }
+  },
+  "image#insta-footer": {
+    "props": {
+      "src": "assets/images/svgs/icon-insta-footer.svg",
+      "maxHeight": 24,
+      "link": {
+        "url": "https://www.instagram.com",
+        "newTab": true
+      }
+    }
+  }
+}

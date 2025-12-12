@@ -1,0 +1,84 @@
+.openIconContainer {
+  :global(.vtex-button) {
+    background: none !important;
+    :global(.vtex-button__label) {
+      padding: 0 !important;
+    }
+  }
+}
+
+.minicartSideBarContentWrapper,
+.drawer {
+  height: 100% !important;
+}
+
+.drawerContent {
+  display: flex;
+  height: 100% !important;
+
+  @media (max-width: 400px) {
+    .drawerStyles {
+      width: 90vw;
+    }
+  }
+}
+
+.minicartIconContainer {
+  width: 22px;
+  height: 24px;
+}
+
+.cartIcon {
+  overflow: initial !important;
+}
+
+.closeIconContainer,
+.minicartTitle {
+  display: none;
+}
+
+.minicartCheckoutButton {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  :global(.vtex-button) {
+    background-color: $white-f0f4f7;
+    border-radius: 0;
+    border: none;
+
+    transition: all 0.25s ease-in-out;
+    &:hover {
+      background-color: #090a16;
+    }
+  }
+  :global(.vtex-button__label) {
+    font-size: 0;
+
+    &::after {
+      content: 'Finalizar compra';
+      color: $white-f0f4f7;
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 2.4px;
+      line-height: 45px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+  }
+}
+
+.minicartQuantityBadge {
+  background-color: $white-f0f4f7;
+  color: #fff;
+  font-family: $Montserrat;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 400px) {
+  .drawerStyles {
+    max-width: 90vw;
+  }
+}

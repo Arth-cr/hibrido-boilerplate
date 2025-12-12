@@ -1,0 +1,15 @@
+{
+  "flex-layout.row#democu": {
+    "children": ["image#example1", "image#example2"]
+  },
+  "image#example1": {
+    "props": {
+      "src": "https://via.placeholder.com/500x600"
+    }
+  },
+  "image#example2": {
+    "props": {
+      "src": "https://via.placeholder.com/500x600"
+    }
+  }
+}

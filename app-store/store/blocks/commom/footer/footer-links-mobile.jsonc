@@ -1,0 +1,106 @@
+{
+  "menu-item#sobre-mobile": {
+    "props": {
+      "blockClass": "footer-accordion-title",
+      "id": "menu-item-atendimento",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Sobre",
+        "text": "Sobre"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#sobre-mobile"]
+  },
+  "vtex.menu@2.x:submenu.accordion#sobre-mobile": {
+    "props": {
+      "blockClass": "footer"
+    },
+    "children": ["vtex.menu@2.x:menu#sobre-mobile"]
+  },
+
+  "vtex.menu@2.x:menu#sobre-mobile": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "menu-item#quem-somos",
+      // "menu-item#blog",
+      "menu-item#indique-e-ganhe"
+    ]
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "menu-item#compras-footer-mobile": {
+    "props": {
+      "blockClass": "footer-accordion-title",
+      "id": "menu-item-atendimento",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Compras",
+        "text": "Compras"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#compras-footer-mobile"]
+  },
+  "vtex.menu@2.x:submenu.accordion#compras-footer-mobile": {
+    "props": {
+      "blockClass": "footer"
+    },
+    "children": ["vtex.menu@2.x:menu#compras-footer-mobile"]
+  },
+
+  "vtex.menu@2.x:menu#compras-footer-mobile": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "menu-item#termos-e-condicoes",
+      "menu-item#devolucao-e-troca",
+      "menu-item#politica-de-cookies"
+    ]
+  },
+
+  ////////////////////////////////////////////////////////////////////////
+
+  "menu-item#contato-mobile": {
+    "props": {
+      "blockClass": "footer-accordion-title",
+      "id": "menu-item-atendimento",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "tagTitle": "Contato",
+        "text": "Contato"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#contato-mobile"]
+  },
+  "vtex.menu@2.x:submenu.accordion#contato-mobile": {
+    "props": {
+      "blockClass": "footer"
+    },
+    "children": ["vtex.menu@2.x:menu#contato-mobile"]
+  },
+  "vtex.menu@2.x:menu#contato-mobile": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "footer-menu-links"
+    },
+    "children": [
+      "menu-item#ajuda",
+      "menu-item#politica-de-privacidade",
+      "menu-item#instagram"
+    ]
+  }
+}

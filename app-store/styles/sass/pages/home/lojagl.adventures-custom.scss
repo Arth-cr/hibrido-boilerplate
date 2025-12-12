@@ -1,0 +1,484 @@
+.ProductsCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  flex-direction: column;
+  margin-bottom: 60px;
+
+  .ProductsCard_title {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 28px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2.8px;
+    text-align: left;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+
+    @media (max-width: 1080px) {
+      font-size: 18px;
+      text-align: center;
+    }
+  }
+}
+
+.ProductsCard_containerLight {
+  width: 100%;
+  padding: 60px 0;
+  background: $black-090a16;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0 115px;
+
+  @media (max-width: 1500px) {
+    gap: 0 16px;
+    padding: 60px 30px;
+  }
+  @media (max-width: 1080px) {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 16px;
+  }
+
+  .ProductsCard_description {
+    .ProductsCard_descriptionName {
+      color: $white-f0f4f7;
+    }
+    .ProductsCard_descriptionText {
+      color: $white;
+    }
+  }
+
+  .ProductsCard_benefitContainer .ProductsCard_benefitText,
+  .ProductsCard_benefitsTitle {
+    color: $white-f0f4f7 !important;
+  }
+
+  .ProductsCard_descriptionButton {
+    background: $black-090a16;
+    transition: all 0.25s ease-in-out;
+    &:hover {
+      background-color: #090a16;
+    }
+  }
+}
+
+.ProductsCard_containerDark {
+  width: 100%;
+  padding: 60px 0;
+  background: $black-090a16;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0 115px;
+
+  @media (max-width: 1500px) {
+    gap: 0 16px;
+    padding: 60px 30px;
+  }
+
+  @media (max-width: 1080px) {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 16px;
+  }
+
+  .ProductsCard_description {
+    .ProductsCard_descriptionName {
+      color: $black-090a16;
+    }
+
+    .ProductsCard_descriptionText {
+      color: $white;
+    }
+  }
+
+  .ProductsCard_benefitsTitle {
+    color: $white;
+  }
+
+  .ProductsCard_descriptionButton {
+    background: $black-090a16;
+    transition: all 0.25s ease-in-out;
+    &:hover {
+      background-color: #f0f4f7;
+    }
+  }
+}
+
+.ProductsCard_description {
+  max-width: 674px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .ProductsCard_descriptionName {
+    font-family: $Neuzeit;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3.2px;
+    line-height: 28px;
+    text-align: center;
+
+    text-transform: uppercase;
+
+    margin-top: 45px;
+
+    @media (max-width: 1080px) {
+      font-size: 18px;
+    }
+  }
+
+  .ProductsCard_descriptionText {
+    font-family: $Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    letter-spacing: 0.8px;
+    line-height: 24px;
+    text-align: center;
+
+    @media (max-width: 1080px) {
+      font-size: 12px;
+    }
+  }
+
+  .ProductsCard_descriptionButton {
+    width: 260px;
+    height: 40px;
+
+    color: $white;
+
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2.4px;
+    line-height: 42px;
+    text-align: center;
+    text-transform: uppercase;
+
+    text-decoration: none;
+
+    margin-top: 30px;
+  }
+}
+
+.ProductsCard_perfumeContainer {
+  .ProductsCard_benefitContainerTitle {
+    font-family: $Neuzeit;
+    color: $white;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    line-height: 28px;
+
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  .ProductsCard_benefitItemContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0 65px;
+
+    .ProductsCard_benefitText {
+      color: #ffffff;
+      font-family: $Montserrat;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      line-height: 20px;
+      text-align: center;
+    }
+  }
+}
+
+.ProductsCard_benefits {
+  max-width: 768px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .ProductsCard_benefitsTitle {
+    font-family: $Montserrat;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.8px;
+    line-height: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+  }
+
+  .ProductsCard_benefitContainer {
+    min-width: 452px;
+
+    margin-bottom: 20px;
+
+    @media (max-width: 1080px) {
+      min-width: unset;
+      width: 100%;
+    }
+
+    .ProductsCard_benefitContainerTitle {
+      display: none;
+    }
+
+    .ProductsCard_benefitItemContainer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-direction: column;
+      gap: 40px 0;
+
+      .ProductsCard_benefitItem {
+        min-width: 195px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px 0;
+
+        .ProductsCard_benefitText {
+          color: $black-090a16;
+          font-family: $Neuzeit;
+          font-size: 18px;
+          font-weight: 700;
+          font-style: normal;
+          letter-spacing: 1.8px;
+          line-height: 28px;
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
+.BeforeAndAfter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+
+  .BeforeAndAfter_title {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 28px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2.8px;
+    line-height: 28px;
+    text-align: center;
+    text-transform: uppercase;
+
+    @media (max-width: 768px) {
+      margin: 60px auto 0px;
+    }
+  }
+
+  .BeforeAndAfter_container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0 16px;
+    padding: 56px 0 0;
+    margin-top: 40px;
+    background: linear-gradient(
+      to top,
+      $white 0%,
+      $white 30%,
+      $black-676873 30%,
+      $black-676873 100%
+    );
+
+    @media (max-width: 1080px) {
+      flex-direction: column;
+      padding: 15px;
+    }
+    .BeforeAndAfter_item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+
+      max-width: 800px;
+    }
+
+    .BeforeAndAfter_itemTitle {
+      color: $black-090a16;
+      font-family: $Montserrat;
+      font-size: 20px;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 2px;
+      line-height: 18px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .BeforeAndAfter_itemButton {
+      width: 100%;
+      height: 40px;
+      border-radius: 606px;
+      background-color: $white-f0f4f7;
+
+      color: $black-676873;
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 2.4px;
+      line-height: 45px;
+      text-align: center;
+      text-transform: uppercase;
+
+      text-decoration: none;
+      margin-top: 20px;
+    }
+  }
+}
+.ManifestBanner_container {
+  max-width: 1365px;
+  margin: 0 auto 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+  @media (max-width: 1080px) {
+    flex-direction: column;
+  }
+}
+
+.ManifestBanner_imageVideoContainer {
+  @media (max-width: 1080px) {
+    max-width: 380px;
+    height: 473px;
+    margin: 105px 0 25px;
+  }
+}
+
+.ManifestBanner_video {
+  @media (max-width: 1080px) {
+    max-width: 380px;
+    height: 473px;
+  }
+}
+
+.ManifestBanner_title {
+  color: $white-f0f4f7;
+  font-family: $Montserrat;
+  font-size: 28px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2.8px;
+  line-height: 72px;
+  text-align: center;
+
+  text-transform: uppercase;
+
+  @media (max-width: 1080px) {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    font-size: 18px;
+    width: 345px;
+  }
+}
+
+.ManifestBanner_text {
+  max-width: 536px;
+  color: $black-231f20;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px;
+  text-align: left;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+    max-width: 345px;
+  }
+}
+
+.InfluencersCarrossel_container {
+  margin: 0 0 120px 0;
+}
+
+.InfluencersCarrossel_influencerContainer {
+  padding: 0 8px;
+  text-decoration: none;
+}
+
+.InfluencersCarrossel_influencerName {
+  width: 100%;
+  height: 58px;
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $white-f0f4f7;
+
+  color: $black-090a16;
+  font-family: $Neuzeit;
+
+  font-size: 16px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.6px;
+  line-height: 28px;
+}
+
+.InfluencersCarrossel_arrowLeft {
+  left: 50px !important;
+  transform: rotate(180deg) translate(0, -50%) !important;
+  z-index: 99;
+  &::before {
+    display: none;
+  }
+}
+
+.InfluencersCarrossel_arrowRight {
+  right: 50px !important;
+  z-index: 99;
+  &::before {
+    display: none;
+  }
+}
+
+.InfluencersCarrossel_title {
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 28px;
+  text-align: center;
+
+  @media (max-width: 1080px) {
+    font-size: 22px;
+  }
+}
+
+.InfluencersCarrossel_influencerImage {
+  width: 100%;
+  height: 100%;
+  max-width: 460px;
+  max-height: 815px;
+}

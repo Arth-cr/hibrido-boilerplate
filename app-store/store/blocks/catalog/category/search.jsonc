@@ -1,0 +1,84 @@
+{
+  "store.search": {
+    "blocks": ["search-result-layout"]
+  },
+  "list-context.image-list#landing": {
+    "children": ["slider-layout#default"],
+    "props": {
+      "height": "auto",
+      "images": [
+        {
+          "image": "assets/images/department/banner-departamento-desktop.png",
+          "mobileImage": "assets/images/department/banner-departamento-mobile.png",
+          "description": "Categoria"
+        }
+      ]
+    }
+  },
+  "search-result-layout": {
+    "blocks": [
+      "search-result-layout.desktop",
+      "search-result-layout.mobile",
+      "search-not-found-layout"
+    ]
+  },
+  "search-result-layout.mobile": {
+    "children": [
+      "list-context.image-list#landing",
+      "breadcrumb.search",
+      "search-title.v2",
+      "flex-layout.row#top",
+      "search-fetch-previous",
+      "flex-layout.row#results",
+      "search-fetch-more",
+      "rich-text#category-seo"
+    ],
+    "props": {
+      "pagination": "show-more",
+      "preventRouteChange": true
+    }
+  },
+  "search-result-layout.desktop": {
+    "children": [
+      "list-context.image-list#landing",
+      "breadcrumb.search",
+      "search-title.v2",
+      "flex-layout.row#top",
+      "search-fetch-previous",
+      "flex-layout.row#results",
+      "search-fetch-more",
+      "rich-text#category-seo"
+    ],
+    "props": {
+      "pagination": "show-more",
+      "preventRouteChange": true
+    }
+  },
+  "flex-layout.row#top": {
+    "children": ["order-by.v2"]
+  },
+  "flex-layout.row#results": {
+    "children": ["flex-layout.col#search"]
+  },
+  "flex-layout.col#filter": {
+    "props": {
+      "width": "20%"
+    },
+    "children": ["filter-navigator.v3"]
+  },
+  "flex-layout.col#search": {
+    "children": ["search-content"]
+  },
+  "search-content": {
+    "blocks": ["gallery", "not-found"]
+  },
+  "gallery": {
+    "blocks": ["product-summary.shelf#default"]
+  },
+  "rich-text#category-seo": {
+    "props": {
+      "text": "**Título Texto SEO**<br><br> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "blockClass": "seo"
+    }
+  }
+}

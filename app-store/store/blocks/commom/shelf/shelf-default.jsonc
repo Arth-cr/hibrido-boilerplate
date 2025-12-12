@@ -1,0 +1,34 @@
+{
+  "product-summary.shelf#default": {
+    "children": [
+      "product-summary-image",
+      "product-summary-name",
+      "flex-layout.row#price-shelf",
+      "product-installments",
+      "add-to-cart-button#shelf-to-cart",
+      "shelf-discount"
+    ]
+  },
+  "add-to-cart-button#shelf-to-cart": {
+    "props": {
+      "text": "Comprar",
+      "blockClass": "shelf-to-cart",
+      "onClickBehavior": "add-to-cart"
+    }
+  },
+  "flex-layout.row#price-shelf": {
+    "children": ["product-list-price", "product-selling-price#summary"],
+    "props": {
+      "blockClass": "price-shelf-container",
+      "preventHorizontalStretch": true,
+      "colGap": 2
+    }
+  },
+
+  "product-selling-price#summary": {
+    "props": {
+      "blockClass": "summary",
+      "message": "{sellingPriceValue}"
+    }
+  }
+}

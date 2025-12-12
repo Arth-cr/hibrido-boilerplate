@@ -1,0 +1,291 @@
+{
+  "store.custom#ajuda": {
+    "blocks": [
+      "rich-text#institucional-breadcrumb",
+      "flex-layout.row#institucional-ajuda"
+    ]
+  },
+  "flex-layout.row#institucional-ajuda": {
+    "children": ["institucional-nav", "flex-layout.col#ajuda"],
+    "props": {
+      "blockClass": "institucional-container"
+    }
+  },
+  "flex-layout.col#ajuda": {
+    "children": [
+      "rich-text#ajuda",
+      "flex-layout.row#ajuda-institucional",
+      "ajuda-form"
+    ],
+    "props": {
+      "width": "70%",
+      "rowGap": 0
+    }
+  },
+
+  "rich-text#ajuda": {
+    "props": {
+      "blockClass": "institucional",
+      "text": "**QUEM SOMOS**<br><br>"
+    }
+  },
+  ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  "flex-layout.row#ajuda-institucional": {
+    "children": ["flex-layout.col#ajuda-institucional"],
+    "props": {
+      "blockClass": ["know-about", "institucional-ajuda"]
+    }
+  },
+  "flex-layout.col#ajuda-institucional": {
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional"],
+    "props": {
+      "blockClass": "know-about"
+    }
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional": {
+    "props": {
+      "orientation": "vertical",
+      "blockClass": "know-about"
+    },
+    "children": [
+      "menu-item#ajuda-institucional-1",
+      "menu-item#ajuda-institucional-2",
+      "menu-item#ajuda-institucional-3",
+      "menu-item#ajuda-institucional-4",
+      "menu-item#ajuda-institucional-5",
+      "menu-item#ajuda-institucional-6"
+    ]
+  },
+
+  "menu-item#ajuda-institucional-1": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-1",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "1. Quais são os meios de pagamento aceitos?",
+        "text": "1. Quais são os meios de pagamento aceitos?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-1"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-1": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-1"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-1": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-1"]
+  },
+  "rich-text#ajuda-institucional-1": {
+    "props": {
+      "text": "Os meios de pagamentos aceitos são Cartão de crédito e PIX. Os pagamentos via cartão de crédito podem ser parcelados em até 12 vezes.",
+      "blockClass": "know-about"
+    }
+  },
+
+  ///////////////////////////////
+
+  "menu-item#ajuda-institucional-2": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-2",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "2. Como aplicar um cupom de desconto?",
+        "text": "2. Como aplicar um cupom de desconto?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-2"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-2": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-2"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-2": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-2"]
+  },
+  "rich-text#ajuda-institucional-2": {
+    "props": {
+      "text": "Depois de colocar um produto no carrinho, prossiga para finalizar sua compra.<br>Na próxima tela, preencha o código do cupom no campo correspondente e os valores para pagamento serão atualizados automaticamente ",
+      "blockClass": "know-about"
+    }
+  },
+
+  ///////////////////////////////
+
+  "menu-item#ajuda-institucional-3": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-3",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "3. Como o frete é calculado ?",
+        "text": "3. Como o frete é calculado ?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-3"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-3": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-3"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-3": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-3"]
+  },
+  "rich-text#ajuda-institucional-3": {
+    "props": {
+      "text": "O custo de frete varia conforme a quantidade de itens comprados, e a distância entre nosso centro de distribuição (localizado em São Paulo) e o endereço de entrega.",
+      "blockClass": "know-about"
+    }
+  },
+
+  ///////////////////////////////
+
+  "menu-item#ajuda-institucional-4": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-4",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "4. Como consultar o status do meu pedido?",
+        "text": "4. Como consultar o status do meu pedido?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-4"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-4": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-4"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-4": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-4"]
+  },
+  "rich-text#ajuda-institucional-4": {
+    "props": {
+      "text": "Assim que finalizada a compra no site, enviaremos um e-mail confirmando seu pedido.<br><br>Para pagamentos realizados via PIX, a confirmação do pagamento é imediata, cartão de crédito até 24 horas úteis e boleto bancário a compensação é de até 03 dias úteis.<br><br>Após a confirmação do pagamento, enviaremos o produto via transportadora para o endereço cadastrado, e você receberá um código de rastreio por e-mail para acompanhar o status da entrega.",
+      "blockClass": "know-about"
+    }
+  },
+
+  ///////////////////////////////
+
+  "menu-item#ajuda-institucional-5": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-5",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "5. Posso alterar minha compra depois de realizada?",
+        "text": "5. Posso alterar minha compra depois de realizada?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-5"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-5": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-5"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-5": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-5"]
+  },
+  "rich-text#ajuda-institucional-5": {
+    "props": {
+      "text": "Não é possível fazer alteração da compra.",
+      "blockClass": "know-about"
+    }
+  },
+
+  ///////////////////////////////
+
+  "menu-item#ajuda-institucional-6": {
+    "props": {
+      "blockClass": "know-about",
+      "id": "ajuda-institucional-6",
+      "type": "custom",
+      "iconId": null,
+      "highlight": false,
+      "itemProps": {
+        "type": "internal",
+        "href": "#",
+        "noFollow": true,
+        "tagTitle": "6. Como funciona a devolução e a troca?",
+        "text": "6. Como funciona a devolução e a troca?"
+      }
+    },
+    "blocks": ["vtex.menu@2.x:submenu.accordion#ajuda-institucional-6"]
+  },
+  "vtex.menu@2.x:submenu.accordion#ajuda-institucional-6": {
+    "props": {
+      "blockClass": "know-about"
+    },
+    "children": ["vtex.menu@2.x:menu#ajuda-institucional-6"]
+  },
+  "vtex.menu@2.x:menu#ajuda-institucional-6": {
+    "props": {
+      "blockClass": "accordion",
+      "orientation": "vertical"
+    },
+    "children": ["rich-text#ajuda-institucional-6"]
+  },
+  "rich-text#ajuda-institucional-6": {
+    "props": {
+      "text": "Consulte nossa política de Devoluções e Trocas em https://clubegl.com.br/pages/devolucao-e-troca",
+      "blockClass": "know-about"
+    }
+  }
+}

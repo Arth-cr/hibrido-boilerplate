@@ -1,0 +1,12 @@
+.flexCol--header__links {
+  flex-direction: row;
+  align-items: center;
+}
+.flexColChild--header__links {
+  height: auto !important;
+}
+
+.flexRowContent--header__middle
+  :global(.vtex-flex-layout-0-x-stretchChildrenWidth):nth-child(2n) {
+  flex: 1;
+}

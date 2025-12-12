@@ -1,0 +1,26 @@
+.paginationDotsContainer--shelf {
+  margin: 0 15%;
+  background-color: $gray-dfe3e7;
+  border-radius: 606px;
+  height: 6px !important;
+  bottom: -25px;
+
+  .paginationDot--shelf {
+    background: transparent;
+    width: 100% !important;
+    height: 6px !important;
+    max-width: 120px;
+    padding: 0;
+  }
+
+  .paginationDot--shelf--isActive {
+    border-radius: 606px;
+    background-color: $black-090a16;
+  }
+}
+
+.slide--shelf {
+  :global(.vtex-product-summary-2-x-element) {
+    justify-content: space-between;
+  }
+}

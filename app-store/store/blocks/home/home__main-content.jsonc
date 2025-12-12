@@ -1,0 +1,203 @@
+{
+  "list-context.media-list#banner-home": {
+    "children": ["slider-layout#home-images"],
+    "props": {
+      "height": "auto",
+      "mediaList": [
+        {
+          "image": "assets/images/banner-home.png",
+          "mobileImage": "assets/images/banner-home-mobile.png",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "slider-layout#home-images": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "autoplay": {
+        "timeout": 5000,
+        "stopOnHover": false
+      },
+      "slideTransition": {
+        "speed": 1000,
+        "delay": 0,
+        "timing": ""
+      },
+      "blockClass": "carousel"
+    }
+  },
+  "slider-layout#default": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": false,
+      "showNavigationArrows": "never",
+      "blockClass": "carousel"
+    }
+  },
+  "products-card": {
+    "props": {
+      "productsCard": [
+        {
+          "lightMode": false,
+          "productImage": "assets/images/home/produto.png",
+          "productName": "Lorem Ipsum",
+          "productDescription": "Lorem Ipsum",
+          "productLink": "#",
+          "productBenefits": [
+            {
+              "benefitTitle": "",
+              "perfumeTemplate": false,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-1.svg",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-2.svg",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-3.svg",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-4.svg",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-5.svg",
+                  "description": "Lorem Ipsum"
+                }
+              ]
+            },
+            {
+              "benefitTitle": "Lorem Ipsum",
+              "perfumeTemplate": true,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-1.png",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-2.png",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-3.png",
+                  "description": "Lorem Ipsum"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "lightMode": true,
+          "productImage": "assets/images/home/produto.png",
+          "productName": "Lorem Ipsum",
+          "productDescription": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting",
+          "productLink": "#",
+          "productBenefits": [
+            {
+              "benefitTitle": "",
+              "perfumeTemplate": false,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-6.svg",
+                  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-2.svg",
+                  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-7.svg",
+                  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-4.svg",
+                  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-5.svg",
+                  "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+                }
+              ]
+            },
+            {
+              "benefitTitle": "Lorem Ipsum",
+              "perfumeTemplate": true,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-1.png",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-4.png",
+                  "description": "Lorem Ipsum"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-3.png",
+                  "description": "Lorem Ipsum"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "slider-layout#sellers": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 0,
+        "tablet": 2,
+        "phone": 2
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "blockClass": "sellers"
+    },
+    "children": [
+      "flex-layout.row#sellers-secure-product",
+      "flex-layout.row#sellers-frete",
+      "flex-layout.row#sellers-express",
+      "flex-layout.row#sellers-trade"
+    ]
+  },
+  "flex-layout.row#sellers-secure-product": {
+    "children": ["flex-layout.col#sellers-secure-product"]
+  },
+  "flex-layout.row#sellers-frete": {
+    "children": ["flex-layout.col#sellers-frete"]
+  },
+  "flex-layout.row#sellers-express": {
+    "children": ["flex-layout.col#sellers-express"]
+  },
+  "flex-layout.row#sellers-trade": {
+    "children": ["flex-layout.col#sellers-trade"]
+  },
+  "list-context.image-list#indique-e-ganhe": {
+    "children": ["slider-layout#default"],
+    "props": {
+      "height": "auto",
+      "images": [
+        {
+          "image": "assets/images/home/indique-e-ganhe.png",
+          "mobileImage": "assets/images/home/indique-e-ganhe-mobile.png",
+          "description": "Banner Indique e Ganhe"
+        }
+      ]
+    }
+  }
+}

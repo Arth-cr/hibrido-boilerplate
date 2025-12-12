@@ -1,0 +1,170 @@
+{
+  "minicart.v2": {
+    "props": {
+      "customPixelEventName": "addToCart",
+      "quantityDisplay": "always",
+      "maxDrawerWidth": 474
+    },
+    "children": ["minicart-base-content"]
+  },
+  "minicart-base-content": {
+    "blocks": ["minicart-empty-state"],
+    "children": [
+      "minicart-header",
+      "shipping-discount-loader",
+      "minicart-product-list",
+      "minicart-footer"
+    ]
+  },
+  "shipping-discount-loader": {
+    "props": {
+      "valueRange": 19900,
+      "active": true
+    }
+  },
+  "minicart-footer": {
+    "children": ["minicart-checkout-button"]
+  },
+
+  "minicart-product-list": {
+    "blocks": ["product-list"]
+  },
+
+  "minicart-summary": {
+    "blocks": ["checkout-summary.compact#minicart"]
+  },
+  "minicart-checkout-button": {
+    "props": {
+      "finishShoppingButtonLink": "/checkout/#/cart"
+    }
+  },
+
+  "checkout-summary.compact#minicart": {
+    "children": ["summary-totalizers#minicart"],
+    "props": {
+      "totalizersToShow": ["Items", "Discounts"]
+    }
+  },
+  "summary-totalizers#minicart": {
+    "props": {
+      "showTotal": true,
+      "showDeliveryTotal": false
+    }
+  },
+  "minicart-empty-state": {
+    "children": ["flex-layout.row#empty-state"]
+  },
+  "flex-layout.row#empty-state": {
+    "children": ["flex-layout.col#empty-state"]
+  },
+  "flex-layout.col#empty-state": {
+    "children": [
+      "rich-text#minicart-default-empty-state",
+      "minicart-close-button"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "verticalAlign": "middle",
+      "rowGap": 5
+    }
+  },
+
+  "product-list": {
+    "blocks": ["product-list-content-mobile"]
+  },
+  "product-list-content-mobile": {
+    "children": ["flex-layout.row#list-row.mobile"]
+  },
+  "flex-layout.row#list-row.mobile": {
+    "children": [
+      "flex-layout.col#image.mobile",
+      "flex-layout.col#main-container.mobile"
+    ],
+    "props": {
+      "fullWidth": true,
+      "paddingBottom": "6",
+      "paddingTop": "5",
+      "colSizing": "auto",
+      "preserveLayoutOnMobile": "true",
+      "blockClass": "product-minicart"
+    }
+  },
+  "flex-layout.col#image.mobile": {
+    "children": ["product-list-image"],
+    "props": {
+      "marginRight": "5"
+    }
+  },
+  "product-list-image": {
+    "props": {
+      "width": 75
+    }
+  },
+  "flex-layout.col#main-container.mobile": {
+    "children": ["flex-layout.row#top.mobile", "flex-layout.row#price.mobile"],
+    "props": {
+      "width": "grow",
+      "blockClass": "product-top-minicart"
+    }
+  },
+  "flex-layout.row#top.mobile": {
+    "children": [
+      "vtex.product-list:product-name",
+      "flex-layout.col#remove-button.mobile"
+    ],
+    "props": {
+      "colSizing": "auto",
+      "preserveLayoutOnMobile": "true"
+    }
+  },
+  "flex-layout.col#remove-button.mobile": {
+    "children": ["remove-button"],
+    "props": {
+      "marginLeft": "3"
+    }
+  },
+  "flex-layout.row#price.mobile": {
+    "children": ["quantity-selector", "price#mobile"],
+    "props": {
+      "marginTop": "0",
+      "preventHorizontalStretch": "true",
+      "blockClass": "product-price-minicart"
+    }
+  },
+  "price#mobile": {
+    "props": {
+      "textAlign": "left"
+    }
+  },
+  "flex-layout.row#quantity-selector.mobile": {
+    "children": ["quantity-selector"],
+    "props": {
+      "marginTop": "auto",
+      "preventHorizontalStretch": "true",
+      "blockClass": "quantity-minicart"
+    }
+  },
+  "quantity-selector": {
+    "props": {
+      "mode": "stepper"
+    }
+  },
+  "flex-layout.row#message.mobile": {
+    "children": ["message#mobile"],
+    "props": {
+      "marginTop": "3"
+    }
+  },
+  "message#mobile": {
+    "props": {
+      "layout": "rows"
+    }
+  },
+
+  "rich-text#minicart-default-empty-state": {
+    "props": {
+      "blockClass": "minicart-default-empty-state",
+      "text": "**Sua sacola está vazia**<br><br>Para continuar comprando, navegue pelas categorias do site ou faça uma busca pelo seu produto."
+    }
+  }
+}

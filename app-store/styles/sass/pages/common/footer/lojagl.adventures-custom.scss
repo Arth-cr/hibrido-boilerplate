@@ -1,0 +1,156 @@
+@media (max-width: 1025px) {
+  .PopupNewsletter_container {
+    width: 90%;
+    max-width: none;
+    padding: 6px;
+  }
+  .PopupNewsletter_newsletter {
+    width: 95%;
+    max-width: none;
+    flex-direction: column;
+  }
+}
+
+.newsletterForm {
+  width: 55%;
+  height: 100%;
+  justify-content: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.newsletterForm,
+.defaultErrorMessage {
+  text-align: center;
+  font: normal normal 300 12px/32px Usual, sans-serif;
+  letter-spacing: 0.6px;
+  color: #595959;
+}
+
+.NewsletterFooter_container {
+  background-color: $white-f0f4f7;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 120px;
+  margin: 0 auto;
+
+  .emailInputContainer {
+    width: 100%;
+    max-width: 768px;
+  }
+  .emailInputContainer :global(.vtex-input__error) {
+    position: absolute;
+    left: 38%;
+  }
+
+  .emailInputContainer :global(.vtex-styleguide-9-x-input) {
+    background: $white-f0f4f7;
+    color: #676873 !important;
+    font-family: $Montserrat;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 8.31px;
+    text-align: left;
+
+    border-radius: 0;
+  }
+  .emailInputContainer :global(.vtex-input-prefix__group) {
+    width: 100%;
+    height: 40px;
+
+    border: none;
+    border-radius: 0;
+  }
+  .emailInputContainer
+    :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 8.31px;
+    text-align: left;
+  }
+
+  .formSubmitContainer :global(.vtex-button) {
+    background: $black-090a16;
+    width: 166px;
+    height: 40px;
+
+    transition: all 0.25s ease-in-out;
+    &:hover {
+      background-color: #f0f4f7;
+    }
+
+    border-radius: 0;
+    border: none;
+  }
+
+  .formSubmitContainer :global(.vtex-button__label) {
+    color: $white;
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2.4px;
+    line-height: 45px;
+    text-align: center;
+  }
+}
+
+.NewsletterFooter_RichText {
+  color: $white;
+  font-family: $Neuzeit;
+  font-size: 28px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2.8px;
+  line-height: 25px;
+  text-align: left;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.SucessContainer_footer {
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: 18px;
+  text-align: center;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  color: $black-090a16;
+  font-weight: 700;
+
+  @media (max-width: 1080px) {
+    margin: 20px 0 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 1080px) {
+  .NewsletterFooter_container {
+    flex-direction: column;
+    padding: 30px 15px;
+  }
+
+  .NewsletterFooter_container .newsletterForm {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 26px;
+  }
+
+  .NewsletterFooter_RichText {
+    font-size: 15px;
+    text-align: center;
+  }
+}

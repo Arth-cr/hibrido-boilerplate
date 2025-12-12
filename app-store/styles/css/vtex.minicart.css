@@ -1,0 +1,83 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.openIconContainer :global(.vtex-button) {
+  background: none !important;
+}
+.openIconContainer :global(.vtex-button) :global(.vtex-button__label) {
+  padding: 0 !important;
+}
+
+.minicartSideBarContentWrapper,
+.drawer {
+  height: 100% !important;
+}
+
+.drawerContent {
+  display: flex;
+  height: 100% !important;
+}
+@media (max-width: 400px) {
+  .drawerContent .drawerStyles {
+    width: 90vw;
+  }
+}
+
+.minicartIconContainer {
+  width: 22px;
+  height: 24px;
+}
+
+.cartIcon {
+  overflow: initial !important;
+}
+
+.closeIconContainer,
+.minicartTitle {
+  display: none;
+}
+
+.minicartCheckoutButton {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.minicartCheckoutButton :global(.vtex-button) {
+  background-color: #f0f4f7;
+  border-radius: 0;
+  border: none;
+  transition: all 0.25s ease-in-out;
+}
+.minicartCheckoutButton :global(.vtex-button):hover {
+  background-color: #090a16;
+}
+.minicartCheckoutButton :global(.vtex-button__label) {
+  font-size: 0;
+}
+.minicartCheckoutButton :global(.vtex-button__label)::after {
+  content: "Finalizar compra";
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 45px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.minicartQuantityBadge {
+  background-color: #f0f4f7;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 400px) {
+  .drawerStyles {
+    max-width: 90vw;
+  }
+}

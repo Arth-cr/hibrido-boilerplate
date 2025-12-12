@@ -1,0 +1,221 @@
+{
+  "store.product": {
+    "blocks": [
+      "flex-layout.row#product-breadcrumb",
+      "condition-layout.product#availability",
+      "product-card-description",
+      "flex-layout.row#product-page-shelf",
+      "flex-layout.row#mobile-fixed"
+    ]
+  },
+  "flex-layout.row#product-breadcrumb": {
+    "props": {
+      "marginTop": 4,
+      "blockClass": "breadcrumb"
+    },
+    "children": ["breadcrumb"]
+  },
+
+  "condition-layout.product#availability": {
+    "props": {
+      "conditions": [
+        {
+          "subject": "isProductAvailable"
+        }
+      ],
+      "Then": "flex-layout.row#product-main",
+      "Else": "flex-layout.row#product-main-availability"
+    }
+  },
+  "flex-layout.row#product-main-availability": {
+    "props": {
+      "blockClass": "product-main"
+    },
+    "children": [
+      "flex-layout.col#product-image",
+      "flex-layout.col#right-col-availability"
+    ]
+  },
+  "flex-layout.row#product-main": {
+    "props": {
+      "blockClass": "product-main"
+    },
+    "children": ["flex-layout.col#product-image", "flex-layout.col#right-col"]
+  },
+  "product-card-description": {
+    "props": {
+      "productsCard": [
+        {
+          "lightMode": false,
+          "videoLink": "740161480",
+          "productBenefits": [
+            {
+              "benefitTitle": "",
+              "perfumeTemplate": false,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-1.svg",
+                  "description": "Fragrância poderosa e sedutora, assinada por Gusttavo Lima"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-2.svg",
+                  "description": "Produzida pela Givaudan, a maior casa de perfumaria do mundo"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-3.svg",
+                  "description": "Perfume oriental amadeirado"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-4.svg",
+                  "description": "Ingredientes importados"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/product-benefits-5.svg",
+                  "description": "Criado na França"
+                }
+              ]
+            },
+            {
+              "benefitTitle": "Notas do Perfume",
+              "perfumeTemplate": true,
+              "benefitDescription": [
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-1.png",
+                  "description": "Cítrico"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-2.png",
+                  "description": "Especiarias"
+                },
+                {
+                  "icon": "assets/images/svgs/benefits/perfume-3.png",
+                  "description": "Madeira e Âmbar"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "flex-layout.col#product-image": {
+    "props": {
+      "width": "65%",
+      "rowGap": 0,
+      "blockClass": "image-and-discount-flag"
+    },
+    "children": ["double-product-images", "shelf-discount"]
+  },
+  "product-images": {
+    "props": {
+      "displayThumbnailsArrows": true
+    }
+  },
+  "flex-layout.col#right-col": {
+    "props": {
+      "preventVerticalStretch": true,
+      "rowGap": 0,
+      "blockClass": "right-col"
+    },
+    "children": [
+      "vtex.store-components:product-name",
+      "flex-layout.row#prices",
+      "product-description",
+      "flex-layout.row#selector-and-buy-button",
+      "flex-layout.col#ambiente-e-troca-segura-pdp",
+      "promo-timer",
+      "collapsible-infos",
+      "product-benefit-icon"
+    ]
+  },
+  "flex-layout.col#right-col-availability": {
+    "props": {
+      "preventVerticalStretch": true,
+      "rowGap": 0,
+      "blockClass": "right-col"
+    },
+    "children": [
+      "vtex.store-components:product-name",
+      "flex-layout.row#availability",
+      "collapsible-infos",
+      "product-benefit-icon"
+    ]
+  },
+  "flex-layout.row#availability": {
+    "props": {
+      "blockClass": "availability"
+    },
+    "children": ["availability-subscriber"]
+  },
+  "flex-layout.row#prices": {
+    "children": ["flex-layout.col#prices"],
+    "props": {
+      "blockClass": "product-prices"
+    }
+  },
+  "flex-layout.col#prices": {
+    "children": ["product-price", "product-installments"],
+    "props": {
+      "blockClass": "product-prices"
+    }
+  },
+  "flex-layout.row#selector-and-buy-button": {
+    "children": ["product-quantity", "add-to-cart-button"],
+    "props": {
+      "blockClass": "selector-and-buy-button"
+    }
+  },
+  "product-description": {
+    "props": {
+      "showTitle": false,
+      "collapseContent": false
+    }
+  },
+  "add-to-cart-button": {
+    "props": {
+      "text": "comprar"
+    }
+  },
+  "flex-layout.row#mobile-fixed": {
+    "children": ["add-to-cart-button"],
+    "props": {
+      "blockClass": "mobile-fixed"
+    }
+  },
+  "product-quantity": {
+    "props": {
+      "showLabel": false,
+      "showUnit": false
+    }
+  },
+  "flex-layout.col#ambiente-e-troca-segura-pdp": {
+    "children": ["rich-text#ambiente-seguro-pdp", "rich-text#troca-gratis-pdp"]
+  },
+  "rich-text#ambiente-seguro-pdp": {
+    "props": {
+      "text": "Ambiente 100% seguro",
+      "blockClass": ["ambiente-e-troca-segura-pdp", "ambiente-seguro-pdp-icon"]
+    }
+  },
+  "rich-text#troca-gratis-pdp": {
+    "props": {
+      "text": "Troca e devolução grátis em até 30 dias",
+      "blockClass": ["ambiente-e-troca-segura-pdp", "troca-gratis-pdp-icon"]
+    }
+  },
+  "flex-layout.row#product-page-shelf": {
+    "children": ["shelf.relatedProducts"]
+  },
+  "shelf.relatedProducts": {
+    "props": {
+      "recommendation": "view",
+      "productList": {
+        "titleText": "VEJA O QUE OUTRAS PESSOAS ESTÃO COMPRANDO",
+        "maxItems": 4,
+        "gap": "ph0"
+      }
+    },
+
+    "blocks": ["product-summary.shelf#default"]
+  }
+}

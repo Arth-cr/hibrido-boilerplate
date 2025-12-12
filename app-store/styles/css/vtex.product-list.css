@@ -1,0 +1,59 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.quantityStepper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 80px;
+  height: 30px;
+  border: 1px solid #d6dade;
+  margin-bottom: 5px;
+}
+.quantityStepper .quantitySelectorIncrease,
+.quantityStepper .quantitySelectorDecrease,
+.quantityStepper .inputContainer {
+  border: none;
+  background: transparent !important;
+  width: 26px;
+  padding: 0;
+}
+.quantityStepper .quantitySelectorDecrease,
+.quantityStepper .quantitySelectorIncrease {
+  font-size: 22px;
+  font-weight: 400;
+  color: #d6dade;
+}
+.quantityStepper .inputContainer {
+  color: #d6dade;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: 45px;
+  text-align: center;
+}
+
+.productPrice {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 18px;
+  text-align: left;
+}
+
+.productName {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 18px;
+  text-align: left;
+}

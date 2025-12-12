@@ -1,0 +1,75 @@
+{
+  "store.login": {
+    "blocks": ["flex-layout.row#login-page"],
+    "parent": {
+      "header": "header#empty",
+      "footer": "footer#empty"
+    }
+  },
+  "header#empty": {
+    "blocks": ["header-layout.desktop#empty", "header-layout.mobile#empty"]
+  },
+  "header-layout.desktop#empty": {
+    "children": ["header-row#empty"]
+  },
+  "header-layout.mobile#empty": {
+    "children": ["header-row#empty"]
+  },
+  "header-row#empty": {
+    "children": ["custom-styles"],
+    "props": {
+      "blockClass": "main-header",
+      "sticky": true
+    }
+  },
+  "footer#empty": {
+    "blocks": ["footer-layout.desktop#empty", "footer-layout.mobile#empty"]
+  },
+  "footer-layout.desktop#empty": {
+    "children": []
+  },
+  "footer-layout.mobile#empty": {
+    "children": []
+  },
+
+  "flex-layout.row#login-page": {
+    "props": {
+      "blockClass": "login-page",
+      "fullWidth": true
+    },
+
+    "children": ["flex-layout.col#login-page"]
+  },
+
+  "flex-layout.col#login-page": {
+    "props": {
+      "blockClass": "login-page-logo",
+
+      "preventVerticalStretch": true,
+      "rowGap": 9
+    },
+
+    "children": ["image#icon-close", "login-content"]
+  },
+  "image#icon-close": {
+    "props": {
+      "blockClass": "icon-close",
+      "src": "assets/images/svgs/close-icon-search-mobile.svg",
+      "link": {
+        "url": "/"
+      }
+    }
+  },
+  "login-content": {
+    "props": {
+      "isInitialScreenOptionOnly": true,
+      "defaultOption": 0,
+      "optionsTitle": "Use uma das opções para fazer login",
+      "accessCodeTitle": "Por favor informe seu E-mail",
+      "emailAndPasswordTitle": "E-mail e Senha",
+      "emailPlaceholder": "Digite seu e-mail",
+      "passwordPlaceholder": "Adicionar sua senha",
+      "hideIconLabel": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+.flexCol--header__links {
+  flex-direction: row;
+  align-items: center;
+
+  @media (max-width: 1080px) {
+    gap: 0 20px;
+  }
+}
+.flexColChild--header__links {
+  height: auto !important;
+}
+
+.flexRow--header_buttonsContainer {
+  background: $white;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+}
+
+.flexRowContent--header_buttonsContainer {
+  width: calc(100% - 160px);
+  padding: 20px 0;
+  margin: 0 auto;
+
+  @media (max-width: 1400px) {
+    width: calc(100% - 100px);
+  }
+  @media (max-width: 1120px) {
+    width: calc(100% - 30px);
+  }
+
+  @media (max-width: 1080px) {
+    width: 100%;
+    display: grid;
+    grid-template-areas:
+      'hamb logo buttons'
+      'search search search';
+    position: relative;
+    grid-template-columns: 100px 1fr 100px;
+    align-items: center;
+
+    :global(.vtex-flex-layout-0-x-stretchChildrenWidth):first-child {
+      grid-area: hamb;
+    }
+    :global(.vtex-flex-layout-0-x-stretchChildrenWidth):nth-child(2n) {
+      grid-area: logo;
+    }
+    :global(.vtex-flex-layout-0-x-stretchChildrenWidth):nth-child(3n) {
+      grid-area: buttons;
+    }
+    :global(.vtex-flex-layout-0-x-stretchChildrenWidth):last-child {
+      grid-area: search;
+    }
+  }
+}
+
+.flexRowContent--header_buttonsContainer
+  :global(.vtex-flex-layout-0-x-stretchChildrenWidth):nth-child(2n) {
+  flex: 1;
+}

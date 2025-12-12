@@ -1,0 +1,11 @@
+.flexRowContent--shelf-buttons {
+  .stretchChildrenWidth:first-child {
+    width: 100% !important;
+    margin-right: 10px;
+  }
+}
+
+.flexRowContent--price-shelf-container {
+  justify-content: center;
+  display: flex;
+}

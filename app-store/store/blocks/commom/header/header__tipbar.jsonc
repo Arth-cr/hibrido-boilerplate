@@ -1,0 +1,20 @@
+{
+  "tip-benefits": {
+    "props": {
+      "benefits": [
+        {
+          "icon": "",
+          "text": "**5% OFF** PARA PAGAMENTO NO PIX"
+        }
+      ]
+    }
+  },
+  "promo-timer": {
+    "props": {
+      "active": false,
+      "theme": "Tema da ação",
+      "link": "#",
+      "endDate": "20230621"
+    }
+  }
+}

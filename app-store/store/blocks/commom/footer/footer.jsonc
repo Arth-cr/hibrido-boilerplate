@@ -1,0 +1,80 @@
+{
+  "footer": {
+    "blocks": ["footer-layout.desktop", "footer-layout.mobile"]
+  },
+  "footer-layout.desktop": {
+    "children": ["flex-layout.row#footer"]
+  },
+  "footer-layout.mobile": {
+    "children": ["flex-layout.row#footer-mobile"]
+  },
+  "flex-layout.row#footer": {
+    "children": ["flex-layout.col#footer"]
+  },
+  "flex-layout.row#footer-mobile": {
+    "children": ["flex-layout.col#footer-mobile"]
+  },
+  "flex-layout.col#footer": {
+    "children": [
+      "newsletter-footer",
+      "flex-layout.row#footer-links",
+      "flex-layout.row#footer-bottom"
+    ]
+  },
+  "flex-layout.col#footer-mobile": {
+    "children": [
+      "newsletter-footer",
+      "flex-layout.row#footer-links-mobile",
+
+      "flex-layout.row#footer-bottom"
+    ]
+  },
+  "flex-layout.row#footer-links-mobile": {
+    "children": [
+      "menu-item#sobre-mobile",
+      "menu-item#compras-footer-mobile",
+      "menu-item#contato-mobile",
+      "vtex.menu@2.x:menu#pagamentos",
+      "vtex.menu@2.x:menu#redes-sociais"
+    ],
+    "props": {
+      "blockClass": "footer-links"
+    }
+  },
+  "newsletter-footer": {
+    "props": {
+      "text": "quer saber mais?",
+      "successMessage": "E-mail cadastrado com sucesso"
+    }
+  },
+  "flex-layout.row#footer-links": {
+    "children": [
+      "vtex.menu@2.x:menu#sobre",
+      "vtex.menu@2.x:menu#compras-footer",
+      "vtex.menu@2.x:menu#contato",
+      "vtex.menu@2.x:menu#pagamentos",
+      "vtex.menu@2.x:menu#redes-sociais"
+    ],
+    "props": {
+      "blockClass": "footer-links"
+    }
+  },
+  "flex-layout.row#footer-bottom": {
+    "children": ["rich-text#direitos-reservados", "rich-text#created-by"],
+    "props": {
+      "blockClass": "footer-bottom"
+    }
+  },
+  "rich-text#direitos-reservados": {
+    "props": {
+      "text": "© 2023, Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "blockClass": "footer-bottom"
+    }
+  },
+  "rich-text#created-by": {
+    "props": {
+      "text": "Created by **<a href='https://adventures.inc/' target='_blank'>hibrido</a>** | Powered by **<a href='https://vtex.com/br-pt/home-2/' target='_blank'>VTEX</a>**",
+      "blockClass": "footer-bottom"
+    }
+  }
+}

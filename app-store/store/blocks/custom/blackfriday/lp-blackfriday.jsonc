@@ -1,0 +1,13 @@
+{
+  "store.custom#blackfriday": {
+    "blocks": ["rich-text#blktitle"]
+  },
+  "rich-text#blktitle": {
+    "props": {
+      "text": "TITULO COM LP",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1"
+    }
+  }
+}

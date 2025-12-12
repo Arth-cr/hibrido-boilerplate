@@ -1,0 +1,99 @@
+.paragraph--sellers {
+  max-width: 260px;
+  color: $black-676873;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 22px;
+  text-align: center;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+    letter-spacing: 0.6px;
+    line-height: 18px !important;
+  }
+}
+.strong--sellers {
+  color: $white-f0f4f7;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 32px;
+  text-transform: uppercase;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    line-height: 18px;
+    text-align: center;
+    margin: 8px 0;
+  }
+}
+
+.wrapper--know-about-title {
+  .headingLevel1--know-about-title {
+    color: $white-f0f4f7;
+    font-family: $Neuzeit;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3.2px;
+    line-height: 28px;
+    text-transform: uppercase;
+    text-align: center;
+
+    margin-bottom: 64px;
+
+    @media (max-width: 1080px) {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+  }
+}
+
+.wrapper--know-about {
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+  font-size: 12px;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px;
+  text-align: left;
+  margin-top: 16px;
+}
+
+.container--sellers-popup {
+  background: $white-f0f4f7;
+  padding: 20px;
+  color: $white;
+  max-width: 250px;
+
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: 20px;
+  text-align: center;
+  visibility: hidden;
+  top: -25px;
+
+  position: absolute;
+  transition: all 0.25s ease-in-out;
+  z-index: 9999;
+
+  &::before {
+    content: '';
+    display: block;
+    width: 8px;
+    height: 8px;
+    background-color: $white-f0f4f7;
+
+    position: absolute;
+    top: -4px;
+    transform: rotate(45deg);
+  }
+}

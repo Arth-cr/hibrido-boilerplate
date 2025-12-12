@@ -1,0 +1,351 @@
+@charset "UTF-8";
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.infoCardContainer--info-card-home {
+  max-width: 1365px;
+  margin: 0 auto 120px;
+}
+@media (max-width: 1080px) {
+  .infoCardContainer--info-card-home {
+    flex-direction: column-reverse;
+    display: flex;
+    position: relative;
+    margin: 0 auto 60px;
+  }
+}
+
+.infoCardHeadline--info-card-home {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2.8px;
+  line-height: 72px;
+  text-align: center;
+  text-transform: uppercase;
+}
+@media (max-width: 1080px) {
+  .infoCardHeadline--info-card-home {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    font-size: 18px;
+  }
+}
+
+.infoCardSubhead--info-card-home {
+  max-width: 536px;
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px;
+  text-align: left;
+}
+@media (max-width: 1080px) {
+  .infoCardSubhead--info-card-home {
+    font-size: 12px;
+    max-width: 345px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .infoCardImageContainer--info-card-home {
+    margin-top: 65px;
+  }
+}
+
+.infoCardCallActionContainer--info-card-home,
+.searchBarIcon--not-found-search--external-search {
+  display: none;
+}
+
+.autoCompleteOuterContainer--not-found-search :global(.vtex-input__suffix) {
+  padding: 0;
+}
+
+.productBrand {
+  color: #231f20;
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  text-align: left;
+}
+
+.sellingPriceValue {
+  line-height: 0;
+}
+
+.sellingPrice .currencyContainer {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px !important;
+  line-height: 42.64px !important;
+  text-align: left;
+}
+
+.productDescriptionText {
+  color: #d6dade;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: 20px;
+  text-align: left;
+  margin: 20px 0;
+}
+
+.productDescriptionContainer {
+  margin-bottom: 30px;
+}
+
+.subscriberContainer {
+  margin-top: 20px;
+  border: 1px solid #dfe3e7;
+  padding: 20px;
+}
+.subscriberContainer .title {
+  font-size: 0;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: normal;
+  text-align: left;
+  text-transform: uppercase;
+}
+.subscriberContainer .title::before {
+  content: "Produto Indisponível";
+  font-size: 14px;
+}
+.subscriberContainer .subscribeLabel {
+  font-size: 0px;
+}
+.subscriberContainer .subscribeLabel::before {
+  content: "Preencha o campo abaixo para ser avisado quando esta peça voltar ao estoque.";
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.6px;
+  line-height: 18px;
+  text-align: left;
+}
+.subscriberContainer .input {
+  margin: 10px 0;
+}
+.subscriberContainer .form {
+  margin: 0;
+}
+.subscriberContainer .content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.subscriberContainer .content :global(.vtex-input-prefix__group) {
+  border: 1px solid #dfe3e7;
+  border-radius: 0;
+}
+.subscriberContainer .content .submit {
+  width: 100%;
+  margin: 0;
+}
+.subscriberContainer .content .submit :global(.vtex-button) {
+  height: 40px;
+  width: 100%;
+  background-color: #090a16;
+  transition: all 0.25s ease-in-out;
+  border: none;
+}
+.subscriberContainer .content .submit :global(.vtex-button):hover {
+  background-color: #f0f4f7;
+}
+.subscriberContainer .content .submit :global(.vtex-button):disabled {
+  opacity: 0.5;
+}
+.subscriberContainer .content .submit :global(.vtex-button) :global(.vtex-button__label) {
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 45px;
+  text-align: center;
+}
+.subscriberContainer .content .submit :global(.vtex-button) :global(.vtex-button__label)::before {
+  content: "AVISE-ME";
+  font-size: 12px;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+}
+.priceContainer .listPriceLabel,
+.priceContainer .sellingPriceLabel {
+  display: none;
+}
+.priceContainer .listPrice {
+  margin: 0;
+}
+.priceContainer .listPrice .listPriceValue {
+  color: #b3a3a0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.5px !important;
+  line-height: 42.64px !important;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  line-height: normal;
+  text-decoration: line-through;
+}
+
+:global(.vtex-store-link-0-x-link--blank-button) {
+  text-decoration: none;
+  display: flex;
+  margin-top: 50px;
+  max-width: fit-content;
+}
+@media (max-width: 1080px) {
+  :global(.vtex-store-link-0-x-link--blank-button) {
+    margin: 50px auto 0;
+  }
+}
+:global(.vtex-store-link-0-x-link--blank-button) :global(.vtex-store-link-0-x-label--blank-button) {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px !important;
+  line-height: 8.31px !important;
+  text-align: center;
+  text-transform: uppercase;
+  max-width: 398px;
+  width: 100%;
+  padding: 12px 53px;
+  border-radius: 0;
+  border: none;
+  background: #f0f4f7;
+}
+
+.container {
+  padding: 0;
+  max-width: 100%;
+}
+
+.stretchChildrenWidth {
+  align-items: center;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 1080px) {
+  .logoLink {
+    justify-content: center;
+  }
+}
+
+.logoContainer {
+  max-width: unset;
+  max-height: unset;
+  min-width: unset;
+  padding: 0;
+  display: flex;
+}
+
+.imageElementLink--header__logo {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 1080px) {
+  .imageElementLink--header__logo {
+    justify-content: center;
+  }
+}
+
+.autoCompleteOuterContainer {
+  max-width: 398px;
+  width: 100%;
+}
+@media (max-width: 1080px) {
+  .autoCompleteOuterContainer {
+    width: 100%;
+    padding: 0 10px;
+    margin: 0 auto;
+  }
+}
+
+.searchBarContainer :global(.vtex-input-prefix__group) {
+  height: 40px;
+  border-radius: 0;
+  border: 1px solid #dfe3e7;
+  background: #f0f4f7;
+}
+.searchBarContainer :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input),
+.searchBarContainer :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) {
+  background: transparent;
+}
+
+.searchIcon {
+  overflow: initial !important;
+  position: relative;
+  bottom: 2px;
+}
+
+.searchBarIcon .closeIcon {
+  position: relative;
+  top: 3px;
+}
+
+.searchBarContainer :global(.vtex-styleguide-9-x-input) {
+  color: #d6dade;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 1.3px;
+  line-height: 8.31px;
+  text-align: left;
+}
+.searchBarContainer :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder {
+  color: #b3a3a0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.3px;
+  line-height: 8.31px;
+  text-align: left;
+}
+
+@media (max-width: 1080px) {
+  .searchBarContainer {
+    display: none;
+  }
+  .imageElement--header__logo {
+    max-width: 150px;
+  }
+}
+.discountContainer .discountInsideContainer {
+  display: none;
+}

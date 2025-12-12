@@ -1,0 +1,80 @@
+:global(.vtex-flex-layout-0-x-flexColChild--lp) {
+  .newsletterForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .emailInputContainer,
+  .nameInputContainer {
+    width: 100%;
+    max-width: 630px;
+  }
+  .nameInputContainer :global(.vtex-input__error),
+  .emailInputContainer :global(.vtex-input__error) {
+    position: absolute;
+    left: 38%;
+  }
+  .nameInputContainer :global(.vtex-styleguide-9-x-input),
+  .emailInputContainer :global(.vtex-styleguide-9-x-input) {
+    background: white;
+    color: #231f20 !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 8.31px;
+    text-align: left;
+  }
+  .nameInputContainer :global(.vtex-input-prefix__group),
+  .emailInputContainer :global(.vtex-input-prefix__group) {
+    height: 40px;
+    border-radius: 0;
+    border: 1px solid #dfe3e7;
+    width: 100%;
+  }
+  .nameInputContainer
+    :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder,
+  .emailInputContainer
+    :global(.vtex-styleguide-9-x-input)::-webkit-input-placeholder {
+    color: #b3a3a0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 8.31px;
+    text-align: left;
+  }
+
+  .formSubmitContainer :global(.vtex-button) {
+    max-width: 344px;
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    border-radius: 0;
+
+    @media (max-width: 575px) {
+      max-width: unset;
+    }
+  }
+
+  .formSubmitContainer :global(.vtex-button__label) {
+    color: #51868a;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2.4px;
+    line-height: 45px;
+    text-align: center;
+  }
+
+  .formSubmitContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

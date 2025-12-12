@@ -1,0 +1,45 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.homeLink::after {
+  content: "Home";
+  color: #231f20;
+  font-weight: 400;
+}
+.homeLink .homeIcon {
+  display: none;
+}
+
+.link,
+.term {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 24.67px;
+  text-align: left;
+  text-transform: uppercase;
+  transition: all 0.25s ease-in-out;
+}
+.link:hover,
+.term:hover {
+  color: #090a16;
+}
+
+.term {
+  font-weight: 700;
+}
+
+.termArrow .caretIcon:first-child,
+.arrow .caretIcon:first-child {
+  color: #231f20;
+  font-weight: 400;
+}
+.termArrow .caretIcon,
+.arrow .caretIcon {
+  color: #f0f4f7;
+  font-weight: 400;
+}

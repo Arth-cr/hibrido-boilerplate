@@ -1,0 +1,28 @@
+{
+  "list-context.image-list#demo": {
+    "children": ["slider-layout#demo-images"],
+    "props": {
+      "height": "auto",
+      "images": [
+        {
+          "image": "https://via.placeholder.com/1920x640",
+          "description": "something something"
+        },
+        {
+          "image": "https://via.placeholder.com/1920x640",
+          "description": "something something"
+        }
+      ]
+    }
+  },
+  "slider-layout#demo-images": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true
+    }
+  }
+}

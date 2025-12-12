@@ -1,0 +1,48 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.installments {
+  color: #676873;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+.installments .installmentValue {
+  font-weight: 700;
+}
+
+.listPriceValue {
+  text-decoration: none;
+}
+.listPriceValue .currencyContainer {
+  color: #b3a3a0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.5px !important;
+  line-height: 42.64px !important;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  line-height: normal;
+  text-decoration: line-through;
+}
+
+.sellingPriceValue .currencyContainer {
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px !important;
+  line-height: 42.64px !important;
+  text-align: left;
+}
+
+.listPrice {
+  margin-right: 18px;
+}

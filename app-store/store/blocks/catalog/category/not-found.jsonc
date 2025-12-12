@@ -1,0 +1,102 @@
+{
+  "store.not-found#product": {
+    "blocks": ["flex-layout.row#search-for-breadcrumb", "rich-text#not-found"]
+  },
+  "rich-text#not-found": {
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "**Página não encontrada** <br><br><br> A página que você tentou acessar não existe ou foi removida.",
+      "blockClass": "not-found"
+    }
+  },
+  "flex-layout.row#search-for-breadcrumb": {
+    "children": [
+      "rich-text#home-link-breadcrumb",
+      "search-title.v2#breadcrumb"
+    ],
+    "props": {
+      "blockClass": "search-for-breadcrumb"
+    }
+  },
+
+  "rich-text#home-link-breadcrumb": {
+    "props": {
+      "text": "[Home > ](/) ",
+      "blockClass": "home-link-breadcrumb"
+    }
+  },
+
+  "search-title.v2#breadcrumb": {
+    "props": {
+      "blockClass": "search-title-breadcrumb"
+    }
+  },
+
+  "search-not-found-layout": {
+    "children": [
+      "flex-layout.row#search-for-breadcrumb",
+      "flex-layout.row#notfound"
+    ]
+  },
+
+  "flex-layout.row#notfound": {
+    "children": ["flex-layout.row#search-not-found"],
+    "props": {
+      "fullWidth": true
+    }
+  },
+
+  "flex-layout.row#search-not-found": {
+    "props": {
+      "blockClass": "not-found-row"
+    },
+    "children": ["flex-layout.col#search-not-found"]
+  },
+  "flex-layout.col#search-not-found": {
+    "children": [
+      "flex-layout.row#search-not-found-1",
+      "rich-text#search-not-found-2",
+      "search-bar#not-found",
+      "not-found-search-button"
+    ]
+  },
+  "flex-layout.row#search-not-found-1": {
+    "children": ["rich-text#search-not-found-1", "search-title.v2"],
+    "props": {
+      "blockClass": "not-found-heading"
+    }
+  },
+  "search-bar#not-found": {
+    "blocks": ["autocomplete-result-list.v2"],
+    "props": {
+      "openAutocompleteOnFocus": true,
+      "maxWidth": "264px",
+      "placeholder": "Digite sua busca",
+      "displayMode": "search-and-clear-buttons",
+      "blockClass": "not-found-search"
+    }
+  },
+
+  "rich-text#search-not-found-1": {
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "Não encontramos resultados para ",
+      "blockClass": "not-found-heading"
+    }
+  },
+
+  "rich-text#search-not-found-2": {
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "Refaça a sua busca",
+      "blockClass": "not-found-sub-heading"
+    }
+  },
+
+  "store.not-found#search": {
+    "blocks": ["flex-layout.row#search-for-breadcrumb", "rich-text#not-found"]
+  }
+}

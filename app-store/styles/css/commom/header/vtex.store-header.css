@@ -1,0 +1,13 @@
+.headerRowContainer--main-header {
+  display: block;
+  max-width: 100%;
+}
+.headerStickyRow--main-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+}
+.headerRowBackground--main-header {
+  background: transparent;
+}

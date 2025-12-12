@@ -1,0 +1,507 @@
+{
+  "definitions": {
+    "MainMenu": {
+      "priority": 100,
+      "type": "object",
+      "properties": {
+        "customLinks": {
+          "type": "array",
+          "title": "Links customizados",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/CustomLinks"
+          }
+        }
+      }
+    },
+    "CustomLinks": {
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "Título do link"
+        },
+        "href": {
+          "type": "string",
+          "title": "Link"
+        },
+        "order": {
+          "type": "number",
+          "title": "Posição"
+        },
+        "banners": {
+          "type": "array",
+          "title": "Banner",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/MenuBanners"
+          }
+        },
+        "hasChildren": {
+          "type": "boolean",
+          "title": "Possui Filhos?"
+        },
+        "children": {
+          "type": "array",
+          "title": "Submenu",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/CustomLinksItem"
+          }
+        }
+      }
+    },
+
+    "MenuBanners": {
+      "properties": {
+        "link": {
+          "type": "string",
+          "title": "Link do Banner"
+        },
+        "name": {
+          "type": "string",
+          "title": "Descrição do Banner"
+        },
+        "image": {
+          "title": "Imagem",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        }
+      }
+    },
+
+    "CustomLinksItem": {
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "Título do Submenu",
+          "default": null
+        },
+        "href": {
+          "type": "string",
+          "title": "Link do Submenu",
+          "default": null
+        },
+        "order": {
+          "type": "number",
+          "title": "Posição do Submenu",
+          "default": null
+        }
+      }
+    },
+
+    "TipBanner": {
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "title": "Ativar ou desativar o bloco",
+          "default": false
+        },
+        "text": {
+          "type": "string",
+          "title": "Texto",
+          "default": ""
+        },
+        "link": {
+          "type": "string",
+          "title": "Link do botão",
+          "default": ""
+        },
+        "image": {
+          "title": "Imagem de fundo",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        }
+      }
+    },
+    "TipBenefits": {
+      "properties": {
+        "benefits": {
+          "type": "array",
+          "title": "Benefícios do Header",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/BenefitsHeader"
+          }
+        }
+      }
+    },
+    "BenefitsHeader": {
+      "properties": {
+        "text": {
+          "type": "string",
+          "title": "Nome do Benefício",
+          "default": ""
+        },
+        "infos": {
+          "type": "string",
+          "title": "Informações do Benefício",
+          "default": ""
+        },
+        "icon": {
+          "title": "Ícone do Benefício",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        }
+      }
+    },
+    "ProductsCard": {
+      "properties": {
+        "productsCard": {
+          "type": "array",
+          "title": "Cartões de Produto",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/Cards"
+          }
+        }
+      }
+    },
+    "Cards": {
+      "properties": {
+        "lightMode": {
+          "type": "boolean",
+          "title": "Ative para a cor clara.",
+          "default": true
+        },
+        "productImage": {
+          "title": "Imagem do Produto",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "productName": {
+          "type": "string",
+          "title": "Nome do Produto",
+          "default": "Lorem Ipsum"
+        },
+        "productDescription": {
+          "type": "string",
+          "title": "Descrição do produto",
+          "default": ""
+        },
+        "productLink": {
+          "type": "string",
+          "title": "Link do Produto",
+          "default": "/"
+        },
+        "productBenefits": {
+          "type": "array",
+          "title": "Cartões de Benefícios do produto",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/BenefitsProductCard"
+          }
+        }
+      }
+    },
+    "BenefitsProductCard": {
+      "properties": {
+        "benefitTitle": {
+          "type": "string",
+          "title": "Título do Cartão",
+          "default": ""
+        },
+        "benefitDescription": {
+          "type": "array",
+          "title": "Benefícios",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/ItemsBenefitsProductCard"
+          }
+        },
+        "perfumeTemplate": {
+          "type": "boolean",
+          "title": "Template de Perfume",
+          "default": false
+        }
+      }
+    },
+    "ItemsBenefitsProductCard": {
+      "properties": {
+        "icon": {
+          "title": "Ícone do Benefício",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          },
+          "default": "https://hibrido.vtexassets.com/assets/vtex/assets-builder/hibrido.adventures-store/0.0.0/images/icons/hidratacao-icon.png"
+        },
+        "description": {
+          "type": "string",
+          "title": "descrição do benefício",
+          "default": "Lorem"
+        }
+      }
+    },
+    "BeforeAndAfter": {
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "title": "Ativar ou desativar o bloco",
+          "default": false
+        },
+        "product": {
+          "type": "array",
+          "title": "Produtos",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/ProductDemostration"
+          }
+        }
+      }
+    },
+
+    "ProductDemostration": {
+      "properties": {
+        "image": {
+          "title": "Imagem Antes e Depois",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "name": {
+          "type": "string",
+          "title": "Nome do Produto",
+          "default": "Sérum Diurno"
+        },
+        "link": {
+          "type": "string",
+          "title": "Link para o Produto",
+          "default": "/"
+        }
+      }
+    },
+    "PromoTimer": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "title": "Ação ativa",
+
+          "default": false
+        },
+        "theme": {
+          "type": "string",
+          "title": "Tema da ação",
+          "default": "Tema da ação"
+        },
+
+        "link": {
+          "type": "string",
+          "title": "Link para a Promoção",
+          "default": "/"
+        },
+        "endDate": {
+          "type": "string",
+          "title": "Data do término da Promoção",
+          "description": "A data deve ser passada no formato ANOMÊSDIA sem espaço entre os números.",
+          "default": "20230323"
+        }
+      }
+    },
+    "ProductsCardDescription": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "title": "Ativar ou desativar o bloco",
+          "default": true
+        },
+        "productsCard": {
+          "type": "array",
+          "title": "Cartões de Benefícios do produto",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/CardVideo"
+          }
+        }
+      }
+    },
+
+    "CardVideo": {
+      "type": "object",
+      "properties": {
+        "lightMode": {
+          "type": "boolean",
+          "title": "Estilo Claro ou Escuro",
+          "default": true
+        },
+        "videoLink": {
+          "title": "Código do vídeo",
+          "type": "string"
+        },
+        "productBenefits": {
+          "type": "array",
+          "title": "Cartões de Benefícios do produto",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/BenefitsVideo"
+          }
+        }
+      }
+    },
+    "BenefitsVideo": {
+      "type": "object",
+      "properties": {
+        "benefitTitle": {
+          "type": "string",
+          "title": "Título do Cartão",
+          "default": ""
+        },
+        "perfumeTemplate": {
+          "type": "boolean",
+          "title": "Template de Notas ou Benefícios",
+          "default": true
+        },
+        "benefitDescription": {
+          "type": "array",
+          "title": "Benefícios",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/BenefitDescriptionVideo"
+          }
+        }
+      }
+    },
+    "BenefitDescriptionVideo": {
+      "properties": {
+        "icon": {
+          "title": "Ícone do Benefício",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          },
+          "default": "https://hibrido.vtexassets.com/assets/vtex/assets-builder/hibrido.adventures-store/0.0.0/images/icons/hidratacao-icon.png"
+        },
+        "description": {
+          "type": "string",
+          "title": "descrição do benefício",
+          "default": "Lorem"
+        }
+      }
+    },
+
+    "ShippingDiscountLoader": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "title": "Ativar ou desativar o bloco",
+          "default": true
+        },
+        "valueRange": {
+          "type": "number",
+          "title": "Valor para atingir o desconto",
+          "default": 23900,
+          "description": "Importante notar que o valor deve ser passado da seguinte forma: R$239,00 > 23900 OU R$1250,00 > 125000"
+        }
+      }
+    },
+    "PopupNewsletter": {
+      "type": "object",
+      "properties": {
+        "img": {
+          "type": "string",
+          "title": "Imagem do Popup",
+          "default": "Lorem",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "imgSucess": {
+          "type": "string",
+          "title": "Imagem de Sucesso",
+
+          "default": "Lorem",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "text": {
+          "type": "string",
+          "title": "Texto do Popup",
+          "default": "Lorem"
+        },
+        "successMessage": {
+          "type": "string",
+          "title": "Mensagem de Sucesso",
+          "default": "Lorem"
+        }
+      }
+    },
+    "InstitucionalNav": {
+      "type": "object",
+      "properties": {
+        "links": {
+          "type": "array",
+          "title": "Links institucionais",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/LinksInstitucionais"
+          }
+        }
+      }
+    },
+    "LinksInstitucionais": {
+      "type": "object",
+      "properties": {
+        "href": {
+          "type": "string",
+          "title": "Caminho da página",
+          "default": "/Lorem"
+        },
+        "title": {
+          "type": "string",
+          "title": "Título da página",
+          "default": "Lorem"
+        }
+      }
+    },
+    "NewsletterFooter": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "title": "Texto Principal",
+          "default": "/Lorem"
+        },
+        "successMessage": {
+          "type": "string",
+          "title": "Mensagem de Sucesso",
+          "default": "/Lorem"
+        }
+      }
+    },
+    "InfluencersCarrossel": {
+      "type": "object",
+      "properties": {
+        "influencer": {
+          "type": "array",
+          "title": "Influencer",
+          "items": {
+            "$ref": "app:hibrido.adventures-custom#/definitions/Influencers"
+          }
+        },
+        "active": {
+          "type": "boolean",
+          "title": "Ativar ou desativar o bloco"
+        }
+      }
+    },
+    "Influencers": {
+      "properties": {
+        "image": {
+          "type": "string",
+          "title": "Imagem do influencer",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "name": {
+          "type": "string",
+          "title": "Nome do Influencer"
+        },
+        "link": {
+          "type": "string",
+          "title": "Link"
+        }
+      }
+    }
+  }
+}

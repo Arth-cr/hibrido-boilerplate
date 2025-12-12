@@ -1,0 +1,39 @@
+{
+  "header": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header.full": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header-layout.desktop": {
+    "children": ["header-row#header-tip", "header-row#header-menu"]
+  },
+  "header-layout.mobile": {
+    "children": ["header-row#header-tip", "header-row#header-menu-mobile"]
+  },
+  "header-row#header-tip": {
+    "children": ["helmet", "tip-benefits", "custom-styles", "cookie-lgpd"],
+    "props": {
+      "blockClass": "main-header",
+      "sticky": false
+    }
+  },
+  "header-row#header-menu": {
+    "children": [
+      "promo-timer",
+      "flex-layout.row#header__buttons",
+      "shipping-discount-loader"
+    ],
+    "props": {
+      "blockClass": ["main-header", "header-menu"],
+      "sticky": true
+    }
+  },
+  "header-row#header-menu-mobile": {
+    "children": ["promo-timer", "flex-layout.row#header__buttons-mobile"],
+    "props": {
+      "blockClass": ["main-header", "header-menu"],
+      "sticky": true
+    }
+  }
+}

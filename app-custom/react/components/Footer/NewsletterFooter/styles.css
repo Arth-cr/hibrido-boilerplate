@@ -1,0 +1,25 @@
+.NewsletterFooter_container {
+}
+.NewsletterFooter_RichText b {
+  color: #51868a;
+}
+
+.NewsletterFooter_text span {
+  color: #231f20;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 2px;
+  line-height: 25px;
+  text-align: left;
+}
+
+.SucessContainer_footer b {
+  font: normal normal normal 12px/24px Usual, sans-serif;
+}
+
+.emailInputContainer
+  :global(.vtex-input:has(.vtex-input__error) .vtex-input-prefix__group) {
+  border-color: red !important;
+}

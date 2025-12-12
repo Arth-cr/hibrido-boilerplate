@@ -1,0 +1,76 @@
+.ShelfBenefitsIcons {
+  display: block;
+  overflow: auto;
+  height: 170px;
+  margin-top: 30px;
+}
+
+.ShelfBenefitsIcons::-webkit-scrollbar {
+  width: 3px;
+}
+.ShelfBenefitsIcons:-webkit-scrollbar-track {
+  background: white;
+}
+.ShelfBenefitsIcons::-webkit-scrollbar-thumb {
+  background: #090a16;
+}
+
+.ShelfBenefitsIcons_iconContainer {
+  display: flex;
+  align-items: center;
+  gap: 0 8px;
+  margin-bottom: 20px;
+}
+
+.ShelfBenefitsIcons_text {
+  color: #090a16;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 18px;
+  text-align: left;
+
+  margin: 0;
+}
+
+:global(.ShelfBenefitsIcons_Acido) {
+  background: url(./assets/acido-shelf-icon.png) no-repeat center center;
+  min-width: 30px;
+  height: 30px;
+  display: block;
+  background-size: contain;
+}
+
+:global(.ShelfBenefitsIcons_NiacinamidaIcon) {
+  background: url(./assets/niacinamida-shelf-icon.png) no-repeat center center;
+  min-width: 30px;
+  height: 30px;
+  display: block;
+  background-size: contain;
+}
+
+:global(.ShelfBenefitsIcons_Extrato) {
+  background: url(./assets/extrato-shelf-icon.png) no-repeat center center;
+  min-width: 30px;
+  height: 30px;
+  display: block;
+  background-size: contain;
+}
+
+:global(.ShelfBenefitsIcons_Ativo) {
+  background: url(./assets/ativo-shelf-icon.png) no-repeat center center;
+  min-width: 30px;
+  height: 30px;
+  display: block;
+  background-size: contain;
+}
+
+:global(.ShelfBenefitsIcons_Vitamina) {
+  background: url(./assets/vitamina-e-shelf-icon.png) no-repeat center center;
+  min-width: 30px;
+  height: 30px;
+  display: block;
+  background-size: contain;
+}

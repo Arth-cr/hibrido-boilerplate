@@ -1,0 +1,32 @@
+{
+  "store.custom#quem-somos": {
+    "path": "/quem-somos"
+  },
+  "store.custom#ajuda": {
+    "path": "/ajuda"
+  },
+  "store.custom#indique-e-ganhe": {
+    "path": "/indique-e-ganhe"
+  },
+  "store.custom#politica-de-cookies": {
+    "path": "/politica-de-cookies"
+  },
+  "store.custom#trocas-e-devolucoes": {
+    "path": "/trocas-e-devolucoes"
+  },
+  "store.custom#privacidade": {
+    "path": "/privacidade"
+  },
+  "store.custom#termos-e-condicoes": {
+    "path": "/termos-e-condicoes"
+  },
+  "store.custom#blank": {
+    "path": "/blank"
+  },
+  "store.custom#presenteaveis": {
+    "path": "/presenteaveis"
+  },
+  "store.storelocator": {
+    "path": "/nossas-lojas"
+  }
+}

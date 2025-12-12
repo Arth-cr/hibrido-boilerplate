@@ -1,0 +1,11 @@
+.mainMenu {
+  display: flex;
+}
+.mainMenuItem {
+  order: 0;
+  list-style: none;
+}
+
+.mainMenuItemLink {
+  color: $color-pink;
+}

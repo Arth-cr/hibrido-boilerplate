@@ -1,0 +1,341 @@
+.options,
+.loading {
+  width: 320px;
+  // padding: 30px 20px 20px;
+  background: $white;
+
+  :global(.vtex__icon-spinner) {
+    color: $white-f0f4f7;
+  }
+}
+
+.optionsList {
+  margin: 15px 0 0;
+}
+
+.formTitle {
+  text-align: center;
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 0.6px;
+  line-height: 24px;
+  text-align: center;
+  color: $black-231f20;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+  align-items: center;
+
+  &::before {
+    content: 'Entrar';
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.8px;
+    line-height: 32px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}
+
+.accessCodeOptionBtn {
+  :global(.vtex-button) {
+    border-radius: 0;
+    border: 1px solid $white-f0f4f7;
+    background: $white;
+    transition: all 0.5s ease-in-out;
+
+    :global(.vtex-button__label) {
+      font-size: 0;
+      padding: 0;
+      &::before {
+        content: '';
+        display: block;
+        background: url(assets/images/svgs/icon-contato-login.svg) no-repeat
+          center center;
+        width: 19px;
+        height: 13px;
+        background-size: contain;
+        margin-right: 15px;
+      }
+      &::after {
+        content: 'Entrar Apenas com e-mail';
+        text-align: center;
+        color: $white-f0f4f7;
+        font-family: $Montserrat;
+        font-size: 11px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 2.2px;
+        line-height: 21px;
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  &:hover {
+    :global(.vtex-button) {
+      border: 1px solid $white-f0f4f7;
+      background: $white-f0f4f7;
+
+      :global(.vtex-button__label) {
+        &::after {
+          color: $white;
+        }
+        &::before {
+          filter: brightness(0) invert(1);
+        }
+      }
+    }
+  }
+}
+
+.emailPasswordOptionBtn {
+  :global(.vtex-button) {
+    border-radius: 0;
+    border: 1px solid $white-f0f4f7;
+    background: $white;
+    transition: all 0.5s ease-in-out;
+
+    :global(.vtex-button__label) {
+      font-size: 0;
+      padding: 0;
+      &::before {
+        content: '';
+        display: block;
+        background: url(assets/images/svgs/icon-email-e-senha-login.svg)
+          no-repeat center center;
+        width: 19px;
+        height: 19px;
+        background-size: contain;
+        margin-right: 15px;
+      }
+
+      &::after {
+        content: 'Entrar com E-mail e senha';
+        text-align: center;
+        color: $white-f0f4f7;
+        font-family: $Montserrat;
+        font-size: 11px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 2.2px;
+        line-height: 21px;
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  &:hover {
+    :global(.vtex-button) {
+      border: 1px solid $white-f0f4f7;
+      background: $white-f0f4f7;
+
+      :global(.vtex-button__label) {
+        &::after {
+          color: $white;
+        }
+        &::before {
+          filter: brightness(0) invert(1);
+        }
+      }
+    }
+  }
+}
+
+.googleOptionBtn {
+  :global(.vtex-button) {
+    border: 1px solid $white-f0f4f7;
+    background: $white;
+    transition: all 0.5s ease-in-out;
+
+    :global(.vtex-button__label) {
+      .oauthLabel {
+        font-size: 0;
+      }
+
+      &::before {
+        content: 'Google';
+        text-align: center;
+        color: $white-f0f4f7;
+        font-family: $Montserrat;
+        font-size: 11px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 2.2px;
+        line-height: 21px;
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  &:hover {
+    :global(.vtex-button) {
+      border: 1px solid $white-f0f4f7;
+      background: $white-f0f4f7;
+
+      :global(.vtex-button__label) {
+        &::after {
+          color: $white;
+        }
+        &::before {
+          filter: brightness(0) invert(1);
+        }
+      }
+    }
+  }
+}
+.facebookOptionBtn {
+  :global(.vtex-button) {
+    border: 1px solid $white-f0f4f7;
+    background: $white;
+    transition: all 0.5s ease-in-out;
+
+    :global(.vtex-button__label) {
+      .oauthLabel {
+        font-size: 0;
+      }
+
+      &::before {
+        content: 'Facebook';
+        text-align: center;
+        color: $white-f0f4f7;
+        font-family: $Montserrat;
+        font-size: 11px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 2.2px;
+        line-height: 21px;
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  &:hover {
+    :global(.vtex-button) {
+      border: 1px solid $white-f0f4f7;
+      background: $white-f0f4f7;
+
+      :global(.vtex-button__label) {
+        &::after {
+          color: $white;
+        }
+        &::before {
+          filter: brightness(0) invert(1);
+        }
+      }
+    }
+  }
+}
+
+.content--emailVerification,
+.content--codeConfirmation,
+.content--emailAndPassword,
+.content--beginCreatePass {
+  width: 345px;
+  background: $white;
+  position: relative;
+
+  .contentFormVisible {
+    width: 100%;
+  }
+
+  :global(.vtex-input-prefix__group) {
+    border: none;
+    border-radius: 0;
+
+    :global(.vtex-input__suffix) {
+      position: absolute;
+      padding: 0;
+      right: 12px;
+      top: 12px;
+    }
+
+    :global(.vtex-styleguide-9-x-input) {
+      border-radius: 0;
+      border: none;
+      color: $brown-b3a3a0;
+
+      background: $white-f0f4f7;
+
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 1.2px;
+      line-height: 8.31px;
+      letter-spacing: 0.55px;
+      &:focus {
+        border-color: $white-f0f4f7;
+        color: $black-231f20;
+      }
+      &::placeholder {
+        color: $brown-b3a3a0;
+        font-family: $Montserrat;
+        font-size: 12px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 1.2px;
+        line-height: 8.31px;
+        letter-spacing: 0.55px;
+      }
+    }
+  }
+
+  .backButton,
+  .sendButton {
+    :global(.vtex-button) {
+      background: none !important;
+      border: none;
+      :global(.vtex-button__label) {
+        padding: 0;
+      }
+      .arrowBackIcon {
+        display: none;
+      }
+    }
+  }
+  .sendButton {
+    :global(.vtex-button__label) {
+      text-align: right;
+      color: $white-f0f4f7;
+      font-family: $Montserrat;
+      font-size: 11px;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 1.1px;
+      line-height: 16.81px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-transform: none;
+      &::after {
+        content: 'Confirmar';
+      }
+    }
+  }
+}
+
+.content--codeConfirmation .sendButton {
+  :global(.vtex-button__label) {
+    &::after {
+      content: 'Enviar';
+    }
+  }
+}
+
+.formFooter {
+  border: none;
+}
+
+.forgotPasswordLink,
+.dontHaveAccount {
+  font: normal normal 300 12px/24px $Montserrat;
+  letter-spacing: 0.6px;
+  color: $brown-b3a3a0;
+}

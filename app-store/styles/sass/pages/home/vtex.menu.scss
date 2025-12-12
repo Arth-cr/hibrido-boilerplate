@@ -1,0 +1,67 @@
+.menuContainer--know-about {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1365px;
+  margin: 0 auto;
+
+  @media (max-width: 1080px) {
+    display: block;
+  }
+}
+
+.menuItem--know-about {
+  padding-bottom: 12px;
+  margin: 0 30px 30px;
+  min-height: 58px;
+  @media (max-width: 1080px) {
+    margin: 0 30px 10px;
+  }
+}
+
+.styledLinkContainer--know-about {
+  padding: 0;
+  margin: 0;
+}
+
+.styledLinkContent--know-about {
+  white-space: break-spaces;
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.9px;
+  line-height: 28px;
+  text-align: left;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+  }
+}
+
+.accordionIcon--know-about--isClosed {
+  font-size: 0;
+
+  background: url(assets/images/svgs/icon-know-about.svg) no-repeat center
+    center;
+  display: block;
+  width: 20px;
+  height: 7px;
+  position: relative;
+  top: 6px;
+}
+
+.accordionIcon--know-about--isOpen {
+  font-size: 0;
+  transform: rotate(180deg);
+  background: url(assets/images/svgs/icon-know-about.svg) no-repeat center
+    center;
+  display: block;
+  width: 20px;
+  height: 7px;
+  position: relative;
+  top: 6px;
+}

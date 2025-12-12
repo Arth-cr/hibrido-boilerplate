@@ -1,0 +1,25 @@
+{
+  "flex-layout.row#categorias": {
+    "children": [
+      "rich-text#category__titulo--1",
+      "rich-text#category__titulo--2"
+    ]
+  },
+  "rich-text#category__titulo--1": {
+    "props": {
+      "text": "TITULO CATEGORIA 1",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1",
+      "blockClass": "home__category--title"
+    }
+  },
+  "rich-text#category__titulo--2": {
+    "props": {
+      "text": "TITULO CATEGORIA 2",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1"
+    }
+  }
+}

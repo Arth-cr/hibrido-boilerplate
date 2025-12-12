@@ -1,0 +1,30 @@
+.NotFoundSearchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px auto;
+
+  background: #090a16;
+  width: 166px;
+  height: 35px;
+  border-radius: 0;
+  border: none;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease-in-out;
+  &:hover {
+    background-color: #f0f4f7;
+  }
+
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 45px;
+  text-align: center;
+
+  text-transform: uppercase;
+}

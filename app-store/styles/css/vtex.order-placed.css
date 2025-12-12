@@ -1,0 +1,153 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.orderPlacedWrapper {
+  padding: 0;
+}
+
+.section--confirmation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f4f7;
+  padding: 15px;
+}
+
+.noticesList {
+  background-color: white;
+}
+
+.noticeListItem {
+  font-size: 18px;
+  font-family: "Montserrat", sans-serif;
+}
+.noticeListItem :global(.vtex-button) {
+  border-radius: 0px;
+  border: none;
+}
+.noticeListItem :global(.vtex-button) :global(.vtex-button__label) {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+  text-transform: none;
+  font-size: 16px;
+}
+
+.cancelOrderButton {
+  display: none;
+}
+
+.orderPaymentItem :global(.vtex-button) {
+  border-radius: 0;
+  border: none;
+}
+.orderPaymentItem :global(.vtex-button) :global(.vtex-button__label) {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+  text-transform: none;
+  font-size: 16px;
+}
+
+.orderNumber,
+.packageDeliveryTitle,
+.confirmationTitle {
+  font-family: "Montserrat", sans-serif;
+}
+
+.confirmationTitle {
+  font-size: 0;
+}
+.confirmationTitle::after {
+  content: "Obrigado pelo seu pedido!";
+  color: #f0f4f7;
+  font-family: "Arial", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+}
+
+.orderNumber,
+.packageDeliveryTitle {
+  color: #f0f4f7;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+}
+
+.totalListItemLabel,
+.totalListItemValue {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.totalListWrapper {
+  justify-content: center;
+}
+
+.totalListItem {
+  color: #f0f4f7;
+  font-family: Arial;
+  font-size: 14px;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+}
+.totalListItem .totalListItemLabel,
+.totalListItem .totalListItemValue {
+  font-weight: 700;
+}
+
+.totalListItem--Items,
+.totalListItem--Discounts,
+.totalListItem--Shipping {
+  color: #231f20;
+  font-family: Arial;
+  font-size: 14px;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+}
+.totalListItem--Items .totalListItemLabel,
+.totalListItem--Items .totalListItemValue,
+.totalListItem--Discounts .totalListItemLabel,
+.totalListItem--Discounts .totalListItemValue,
+.totalListItem--Shipping .totalListItemLabel,
+.totalListItem--Shipping .totalListItemValue {
+  font-weight: 400;
+}
+
+.orderOptionsWrapper :global(.vtex-button) {
+  border-radius: 0;
+  background-color: #f0f4f7;
+  border: none;
+  height: 40px;
+  transition: all 0.25s ease-in-out;
+}
+.orderOptionsWrapper :global(.vtex-button):hover {
+  background-color: #090a16;
+}
+.orderOptionsWrapper :global(.vtex-button) :global(.vtex-button__label) {
+  color: #fbfcfe;
+  font-family: Arial;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+}

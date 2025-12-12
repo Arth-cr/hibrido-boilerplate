@@ -1,0 +1,71 @@
+{
+  "store.custom#presenteaveis": {
+    "blocks": [
+      "list-context.media-list#presenteaveis",
+      "search-result-layout.customQuery#presenteaveis"
+    ]
+  },
+  "list-context.media-list#presenteaveis": {
+    "children": ["slider-layout#home-images"],
+    "props": {
+      "height": "auto",
+      "mediaList": [
+        {
+          "image": "assets/images/banner-presenteaveis-1.png",
+          "mobileImage": "assets/images/banner-home-mobile.png",
+          "description": ""
+        },
+        {
+          "image": "assets/images/banner-presenteaveis-2.png",
+          "mobileImage": "assets/images/banner-home-mobile.png",
+          "description": ""
+        },
+        {
+          "image": "assets/images/banner-presenteaveis-3.png",
+          "mobileImage": "assets/images/banner-home-mobile.png",
+          "description": ""
+        }
+      ]
+    }
+  },
+  "search-result-layout.customQuery#presenteaveis": {
+    "props": {
+      "querySchema": {
+        "orderByField": "OrderByReleaseDateDESC",
+        "hideUnavailableItems": true,
+        "maxItemsPerPage": 8,
+        "queryField": "143",
+        "mapField": "?map=productClusterIds"
+      }
+    },
+    "blocks": [
+      "search-result-layout.desktop#presenteaveis",
+      "search-result-layout.mobile#presenteaveis",
+      "search-not-found-layout"
+    ]
+  },
+  "search-result-layout.desktop#presenteaveis": {
+    "children": ["rich-text#presenteaveis", "flex-layout.row#results"],
+    "props": {
+      "pagination": "show-more",
+      "preventRouteChange": true,
+      "blockClass": "presenteaveis"
+    }
+  },
+  "search-result-layout.mobile#presenteaveis": {
+    "children": ["rich-text#presenteaveis", "flex-layout.row#results"],
+    "props": {
+      "pagination": "show-more",
+      "preventRouteChange": true,
+      "blockClass": "presenteaveis"
+    }
+  },
+  "rich-text#presenteaveis": {
+    "props": {
+      "text": "Presenteaveis",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "shelf-title"
+    }
+  }
+}

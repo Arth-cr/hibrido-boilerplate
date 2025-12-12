@@ -1,0 +1,194 @@
+.productBrand {
+  color: $black-231f20;
+  font-family: $Montserrat;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  text-align: left;
+}
+
+.sellingPriceValue {
+  line-height: 0;
+}
+
+.sellingPrice {
+  .currencyContainer {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px !important;
+    line-height: 42.64px !important;
+    text-align: left;
+  }
+}
+
+.productDescriptionText {
+  color: $gray-d6dade;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.65px;
+  line-height: 20px;
+  text-align: left;
+  margin: 20px 0;
+}
+
+.productDescriptionContainer {
+  margin-bottom: 30px;
+}
+
+.subscriberContainer {
+  margin-top: 20px;
+  border: 1px solid $gray-dfe3e7;
+  padding: 20px;
+
+  .title {
+    font-size: 0;
+
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.4px;
+    line-height: normal;
+    text-align: left;
+    text-transform: uppercase;
+
+    &::before {
+      content: 'Produto Indisponível';
+      font-size: 14px;
+    }
+  }
+
+  .subscribeLabel {
+    font-size: 0px;
+
+    &::before {
+      content: 'Preencha o campo abaixo para ser avisado quando esta peça voltar ao estoque.';
+      color: $white-f0f4f7;
+      font-family: $Montserrat;
+      font-size: 12px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 0.6px;
+      line-height: 18px;
+      text-align: left;
+    }
+  }
+
+  .input {
+    margin: 10px 0;
+  }
+
+  .form {
+    margin: 0;
+  }
+
+  .content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    :global(.vtex-input-prefix__group) {
+      border: 1px solid $gray-dfe3e7;
+      border-radius: 0;
+    }
+
+    .submit {
+      width: 100%;
+      margin: 0;
+      :global(.vtex-button) {
+        height: 40px;
+        width: 100%;
+        background-color: $black-090a16;
+
+        transition: all 0.25s ease-in-out;
+        &:hover {
+          background-color: #f0f4f7;
+        }
+        border: none;
+
+        &:disabled {
+          opacity: 0.5;
+        }
+
+        :global(.vtex-button__label) {
+          color: $white;
+          font-family: $Montserrat;
+          font-size: 0px;
+          font-weight: 400;
+          font-style: normal;
+          letter-spacing: 2.4px;
+          line-height: 45px;
+          text-align: center;
+          &::before {
+            content: 'AVISE-ME';
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+
+  .listPriceLabel,
+  .sellingPriceLabel {
+    display: none;
+  }
+  .listPrice {
+    margin: 0;
+    .listPriceValue {
+      color: $brown-b3a3a0;
+      font-family: $Montserrat;
+      font-size: 15px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 1.5px !important;
+      line-height: 42.64px !important;
+      text-align: left;
+      text-transform: uppercase;
+      letter-spacing: normal;
+      line-height: normal;
+      text-decoration: line-through;
+    }
+  }
+}
+
+:global(.vtex-store-link-0-x-link--blank-button) {
+  text-decoration: none;
+  display: flex;
+  margin-top: 50px;
+  max-width: fit-content;
+
+  @media (max-width: 1080px) {
+    margin: 50px auto 0;
+  }
+
+  :global(.vtex-store-link-0-x-label--blank-button) {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2.4px !important;
+    line-height: 8.31px !important;
+    text-align: center;
+    text-transform: uppercase;
+
+    max-width: 398px;
+    width: 100%;
+    padding: 12px 53px;
+    border-radius: 0;
+
+    border: none;
+    background: $white-f0f4f7;
+  }
+}

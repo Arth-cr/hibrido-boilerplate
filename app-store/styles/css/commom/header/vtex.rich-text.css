@@ -1,0 +1,8 @@
+.paragraph--header__tipbar--text {
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  flex: none;
+  letter-spacing: 0.36px;
+  font-weight: 400;
+}

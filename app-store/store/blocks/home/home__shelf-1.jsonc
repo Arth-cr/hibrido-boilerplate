@@ -1,0 +1,86 @@
+{
+  "slider-layout#demo-products": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 1,
+        "phone": 1
+      },
+      // "centerMode": {
+      //   "desktop": "disabled",
+      //   "tablet": "disabled",
+      //   "phone": "to-the-left"
+      // },
+      "infinite": false,
+      "showNavigationArrows": "always",
+      "showPaginationDots": "never",
+      "blockClass": "shelf"
+    }
+  },
+
+  "flex-layout.row#best-seller": {
+    "children": ["flex-layout.col#best-seller"]
+  },
+  "flex-layout.col#best-seller": {
+    "children": [
+      "rich-text#best-seller",
+      "list-context.product-list#best-seller"
+    ]
+  },
+  "rich-text#best-seller": {
+    "props": {
+      "text": "Mais vendidos",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "shelf-title"
+    }
+  },
+  "list-context.product-list#best-seller": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#demo-products"],
+    "props": { "collection": "138", "blockClass": "shelf-home" }
+  },
+
+  "flex-layout.row#perfumes": {
+    "children": ["flex-layout.col#perfumes"]
+  },
+  "flex-layout.col#perfumes": {
+    "children": ["rich-text#perfumes", "list-context.product-list#perfumes"]
+  },
+  "rich-text#perfumes": {
+    "props": {
+      "text": "Perfumes",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "shelf-title"
+    }
+  },
+  "list-context.product-list#perfumes": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#demo-products"],
+    "props": { "collection": "139", "blockClass": "shelf-home" }
+  },
+
+  "flex-layout.row#barba-cabelo-bigode": {
+    "children": ["flex-layout.col#barba-cabelo-bigode"]
+  },
+  "flex-layout.col#barba-cabelo-bigode": {
+    "children": [
+      "rich-text#barba-cabelo-bigode",
+      "list-context.product-list#barba-cabelo-bigode"
+    ]
+  },
+  "rich-text#barba-cabelo-bigode": {
+    "props": {
+      "text": "Barba, Cabelo e Bigode",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "shelf-title"
+    }
+  },
+  "list-context.product-list#barba-cabelo-bigode": {
+    "blocks": ["product-summary.shelf#default"],
+    "children": ["slider-layout#demo-products"],
+    "props": { "collection": "140", "blockClass": "shelf-home" }
+  }
+}

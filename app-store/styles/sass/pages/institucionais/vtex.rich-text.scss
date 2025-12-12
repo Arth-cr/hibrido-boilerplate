@@ -1,0 +1,315 @@
+.container--institucional {
+  margin-top: 30px;
+
+  @media (max-width: 1080px) {
+    margin: 30px 15px;
+  }
+}
+.container--indique-e-ganhe {
+  margin-top: 0px;
+
+  @media (max-width: 1080px) {
+    margin: 0px;
+  }
+}
+
+.container--institucional-title {
+  margin: 0;
+  @media (max-width: 1080px) {
+    margin: 0px 15px;
+  }
+}
+
+.wrapper--institucional-perguntas-frequentes-inst {
+  @media (max-width: 1080px) {
+    margin: 0px 15px;
+  }
+}
+
+.paragraph--institucional {
+  color: $black-231f20;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.8px !important;
+  line-height: 25px !important;
+  text-align: left;
+}
+
+.strong--institucional {
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px !important;
+  line-height: 28px !important;
+  text-align: left;
+}
+
+.container--institucional-perguntas-frequentes-inst {
+  margin-top: 30px;
+  .paragraph--institucional-perguntas-frequentes-inst {
+    color: $black-231f20;
+    font-family: $Montserrat;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.8px;
+    line-height: 25px;
+    text-align: left;
+    .strong--institucional-perguntas-frequentes-inst {
+      color: $white-f0f4f7;
+    }
+  }
+}
+
+.container--institucional-breadcrumb {
+  padding: 0 80px;
+
+  .paragraph,
+  .link--institucional-breadcrumb {
+    font-family: $Montserrat;
+    font-size: 11px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.1px;
+    line-height: 24.67px;
+    text-align: left;
+    color: $brown-b3a3a0;
+    text-decoration: none;
+
+    .strong {
+      color: $white-f0f4f7;
+    }
+  }
+}
+.container--lp-text {
+  margin: 20px 0 50px;
+
+  @media (max-width: 1440px) {
+    margin: 10px 0 25px;
+  }
+}
+
+.paragraph--lp-text {
+  border-radius: 10px;
+  background-color: #ded4cc;
+  padding: 8px 20px;
+  color: #5b8187;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 21px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: left;
+
+  @media (max-width: 1440px) {
+    font-size: 18px;
+  }
+  @media (max-width: 1080px) {
+    font-size: 16px;
+  }
+}
+
+.container--lp-title {
+  justify-content: center;
+}
+
+.strong--lp-title {
+  font-family: 'Montserrat', sans-serif;
+
+  color: #e1e1e1;
+  font-size: 39px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 57.8px;
+
+  @media (max-width: 1440px) {
+    font-size: 21px;
+    line-height: 32.86px;
+  }
+
+  @media (max-width: 1080px) {
+    font-size: 18px;
+    line-height: 28.86px;
+  }
+}
+
+.container--lp-warning {
+  @media (max-width: 1080px) {
+    justify-content: center;
+  }
+}
+
+.paragraph--lp-warning {
+  font-family: 'Montserrat', sans-serif;
+  color: #b7d0d4;
+  font-size: 21px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 34.79px;
+  text-align: left;
+  text-transform: uppercase;
+  border-radius: 8px;
+  background-color: #187d8d;
+  padding: 4px 8px;
+
+  @media (max-width: 1440px) {
+    font-size: 14px;
+  }
+}
+
+.paragraph--lp-group {
+  color: #ded4cc;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: center;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+  }
+}
+
+:global(.vtex-store-link-0-x-link--link-lp-wpp) {
+  text-decoration: none;
+  margin: 30px auto 40px;
+  display: flex;
+
+  @media (max-width: 1440px) {
+    margin-top: 15px;
+  }
+  @media (max-width: 1080px) {
+    justify-content: center;
+  }
+}
+
+:global(.vtex-store-link-0-x-label--link-lp-wpp) {
+  border-radius: 8px;
+  background-color: #00cb21;
+  padding: 12px 16px;
+
+  color: #ded4cc;
+
+  font-family: 'Nunito sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-align: left;
+  text-transform: uppercase;
+
+  display: flex;
+  align-items: center;
+  gap: 0 12px;
+
+  width: max-content;
+
+  margin-top: auto;
+
+  &::before {
+    content: '';
+    background: url(assets/images/svgs/lp-wpp-icon.svg) no-repeat center center;
+    background-size: contain;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+  }
+
+  @media (max-width: 1440px) {
+    padding: 6px 16px;
+    font-size: 16px;
+  }
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+  }
+}
+
+.wrapper--not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: column;
+  margin-top: 60px;
+  &::before {
+    content: '';
+    background: url(assets/images/icons/not-found-icon.png) no-repeat center
+      center;
+    width: 48px;
+    height: 40px;
+    display: block;
+  }
+  .strong {
+    color: #f0f4f7;
+    font-family: $Neuzeit;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 3.2px;
+    line-height: 28px;
+    text-align: center;
+
+    text-transform: uppercase;
+    @media (max-width: 1080px) {
+      font-size: 18px;
+    }
+  }
+
+  .paragraph {
+    color: $black-676873;
+    font-family: $Montserrat;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.6px;
+    line-height: 20px;
+    text-align: center;
+    font-size: 18px;
+    @media (max-width: 1080px) {
+      font-size: 12px;
+    }
+  }
+}
+
+.paragraph--not-found-heading,
+.paragraph--not-found-sub-heading {
+  color: #231f20;
+  font-family: $Montserrat;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.wrapper--not-found-sub-heading {
+  margin: 0 0 30px;
+}
+
+.headingLevel2--institucional {
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3.2px;
+  line-height: 40px;
+  text-transform: uppercase;
+
+  margin: 0 0 40px;
+}
+
+.paragraph--center {
+  text-align: center !important;
+}

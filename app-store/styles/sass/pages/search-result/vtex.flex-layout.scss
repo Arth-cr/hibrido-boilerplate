@@ -1,0 +1,30 @@
+.flexRowContent--search-for-breadcrumb {
+  display: flex;
+  align-items: center;
+  margin: 20px auto 0;
+
+  max-width: 80%;
+  width: auto;
+  .stretchChildrenWidth {
+    width: auto !important;
+  }
+}
+
+.flexRowContent--not-found-row {
+  padding: 30px 15px;
+  border: 1px solid #d8dbde;
+  background-color: #ffffff;
+
+  max-width: 80%;
+  margin: 20px auto 140px;
+  :global(.vtex-store-components-3-x-searchBarContainer) {
+    max-width: unset !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    :global(.vtex-store-components-3-x-autoCompleteOuterContainer) {
+      margin: 0 auto;
+    }
+  }
+}

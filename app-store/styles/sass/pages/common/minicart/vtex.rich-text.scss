@@ -1,0 +1,18 @@
+.wrapper--minicart-default-empty-state {
+  padding: 0 15px;
+  .paragraph {
+    font-family: $Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 2.8px;
+    line-height: 22px;
+    text-align: center;
+
+    .strong {
+      text-transform: uppercase;
+      color: $white-f0f4f7;
+      font-size: 18px;
+    }
+  }
+}

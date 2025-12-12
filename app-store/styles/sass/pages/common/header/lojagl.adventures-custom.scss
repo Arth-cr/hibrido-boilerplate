@@ -1,0 +1,831 @@
+.TipBanner_container {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0 55px;
+  @media (max-width: 1080px) {
+    height: 50px;
+  }
+}
+
+.TipBanner_text {
+  color: $white;
+  font-family: $Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1.8px;
+  line-height: 22px;
+  text-align: left;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: normal;
+  text-transform: uppercase;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.2px;
+    line-height: 18px;
+    text-align: center;
+  }
+}
+
+.TipBanner_link {
+  width: 166px;
+  height: 40px;
+  border-radius: 606px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: $white;
+
+  color: $brown-c1a799;
+  font-family: $Montserrat;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 45px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  @media (max-width: 1080px) {
+    display: none;
+  }
+}
+
+.TipBenefits_container {
+  width: 100%;
+  height: 40px;
+  background: $white-f0f4f7;
+  position: relative;
+  display: block !important;
+
+  @media (max-width: 1080px) {
+    height: 25px;
+  }
+
+  @media (min-width: 1080px) {
+    padding: 0 60px;
+  }
+}
+
+.TipBenefits_benefit {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0 8px;
+
+  height: 40px;
+
+  @media (max-width: 1080px) {
+    height: 25px;
+  }
+
+  position: relative;
+  &:hover {
+    .TipBenefits_benefitPopup {
+      visibility: visible;
+      top: 54px;
+      z-index: 9999;
+    }
+  }
+}
+
+.TipBenefits_benefitText {
+  color: $white;
+  font-family: $Montserrat;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 29px;
+  text-align: left;
+  text-transform: uppercase;
+
+  margin: -1px 0;
+}
+
+.TipBenefits_benefitPopup {
+  width: 250px;
+  background: $black-676873;
+  padding: 20px;
+  border-radius: 12px;
+
+  color: $white-f0f4f7;
+  font-family: $Montserrat;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 18px;
+  text-align: center;
+
+  visibility: hidden;
+  top: -25px;
+  position: absolute;
+
+  transition: all 0.25s ease-in-out;
+  z-index: 9999;
+
+  &::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+
+    background: $black-676873;
+    transform: rotate(45deg);
+    display: block;
+    position: absolute;
+    top: -6px;
+    left: 48%;
+  }
+}
+
+.mainMenu_mobileHamburguer {
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+}
+
+.mainMenu_mobileHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin: 0 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid $gray-dfe3e7;
+  width: 100%;
+}
+
+.mainMenu_mobileItem {
+  font: normal 700 normal 14px/21px $Montserrat;
+  letter-spacing: 0.6px;
+  color: $white-f0f4f7;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  gap: 0 9px;
+  text-decoration: none;
+
+  background: none;
+  border: none;
+
+  :global(.vtex-render-runtime-8-x-lazyload) {
+    width: 20px;
+    object-fit: scale-down;
+  }
+}
+
+.mainMenu_mobileFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 22px 0;
+  margin: 0 18px;
+  padding: 20px 0;
+  border-top: 1px solid #000;
+}
+
+.LoginButton {
+  background: url(assets/images/svgs/icon-login.svg) no-repeat center center;
+  width: 24px;
+  height: 24px;
+  display: block;
+
+  border: none;
+  transition: all 0.5s ease;
+
+  cursor: pointer;
+}
+
+.LoginButton_container {
+  position: relative;
+  margin: 0 40px;
+}
+
+.LoginButton_containerLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  position: absolute;
+  top: 50px;
+  right: -80px;
+
+  width: 182px;
+  min-height: 124px;
+  background-color: $white-f0f4f7;
+
+  z-index: 9;
+
+  padding-bottom: 15px;
+
+  &::before {
+    content: '';
+    display: block;
+    width: 12px;
+    height: 12px;
+    background-color: $white-f0f4f7;
+
+    position: absolute;
+    top: -6px;
+    transform: rotate(45deg);
+  }
+}
+
+.LoginButton_mettings,
+.LoginButton_entrarCadastrar {
+  color: $black-090a16;
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  text-align: center;
+
+  text-decoration: none;
+}
+
+.LoginButton_logout {
+  color: $white;
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  text-align: center;
+  text-decoration: underline;
+
+  padding: 0;
+  margin: 0;
+}
+
+.LoginButton_link {
+  color: $white;
+  font-family: $Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  text-align: center;
+
+  text-decoration: none;
+}
+
+.LoginButton_logout {
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mainMenu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mainMenuContainer {
+  width: 85%;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  padding: 0;
+  margin: 0;
+
+  @media (max-width: 1360px) {
+    width: 95%;
+  }
+}
+
+.mainMenuItem {
+  list-style: none;
+  position: relative;
+
+  .mainMenuItemLink {
+    color: $black-676873;
+    font-family: $Montserrat;
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 45px;
+    text-align: left;
+    text-transform: uppercase;
+
+    text-decoration: none;
+
+    @media (max-width: 1400px) and (min-width: 1191px) {
+      font-size: 12px;
+    }
+
+    @media (max-width: 1190px) and (min-width: 1080px) {
+      font-size: 10px;
+    }
+  }
+
+  .subMenu {
+    width: max-content;
+    padding: 15px;
+    display: block;
+    background: $white-fbfcfe;
+    border-radius: 12px;
+    visibility: hidden;
+    opacity: 0;
+    top: 50px;
+    left: -175%;
+
+    position: absolute;
+
+    transition: all 0.25s ease-in-out;
+  }
+
+  .subMenuContainer {
+    padding: 0;
+    margin: 0;
+  }
+
+  .subMenuContainerLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+    .subMenuItem {
+      list-style: none;
+      .subMenuItemLink {
+        color: $black-231f20;
+        font-family: $Montserrat;
+        font-size: 14px;
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: 1.4px;
+        line-height: 45px;
+        text-align: center;
+        text-decoration: none;
+
+        @media (max-width: 1080px) {
+          line-height: 0px;
+        }
+      }
+      @media (max-width: 1080px) {
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  &:hover {
+    .subMenu {
+      opacity: 1;
+      visibility: visible;
+    }
+    .mainMenuItemLink {
+      color: $white-f0f4f7;
+      font-family: $Montserrat;
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: underline;
+
+      @media (max-width: 1400px) and (min-width: 1191px) {
+        font-size: 12px;
+      }
+
+      @media (max-width: 1190px) and (min-width: 1080px) {
+        font-size: 10px;
+      }
+    }
+  }
+}
+
+.scrollHeader {
+  :global(.vtex-flex-layout-0-x-flexRow--header_buttonsContainer) {
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0)
+    ) !important;
+    position: absolute;
+    width: 100%;
+  }
+
+  :global(.vtex-store-components-3-x-imageElement--header__logo),
+  :global(.vtex-minicart-2-x-cartIcon),
+  :global(.vtex-store-components-3-x-searchIcon),
+  :global(.vtex-store-components-3-x-logoImage),
+  .LoginButton,
+  .mainMenu_mobileHamburguer,
+  .SearchCustom_iconClose,
+  .SearchCustom_iconOpen {
+    filter: brightness(0) invert(1);
+  }
+
+  :global(.vtex-store-components-3-x-searchBarContainer)
+    :global(.vtex-input-prefix__group) {
+    border: 1px solid $white;
+    background: transparent;
+  }
+
+  :global(.vtex-store-components-3-x-searchBarContainer)
+    :global(.vtex-styleguide-9-x-input),
+  :global(.vtex-store-components-3-x-searchBarContainer)
+    :global(.vtex-input__suffix) {
+    background: transparent;
+
+    &::-webkit-input-placeholder {
+      color: $white;
+    }
+  }
+
+  .mainMenuItem {
+    .mainMenuItemLink {
+      color: $white;
+    }
+
+    &:hover {
+      .mainMenuItemLink {
+        color: $white;
+      }
+    }
+  }
+}
+
+:global(.vtex-store-components-3-x-imageElement--header__logo),
+:global(.vtex-minicart-2-x-cartIcon),
+:global(.vtex-store-components-3-x-searchBarContainer)
+  :global(.vtex-input-prefix__group),
+:global(.vtex-store-components-3-x-searchBarContainer)
+  :global(.vtex-styleguide-9-x-input),
+:global(.vtex-store-components-3-x-searchBarContainer)
+  :global(.vtex-input__suffix),
+:global(.vtex-store-components-3-x-searchIcon),
+.LoginButton,
+.mainMenuItem,
+.mainMenuItemLink {
+  transition: all 0.25s ease;
+}
+
+.lgpd_container {
+  width: 396px;
+  background-color: $white-f0f4f7;
+
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+
+  padding: 30px 35px 20px 20px;
+
+  @media (max-width: 420px) {
+    width: 90vw;
+  }
+
+  .lgpd_p {
+    color: $white;
+    font-family: $Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.6px;
+    line-height: 22px;
+    text-align: left;
+
+    margin: 0;
+  }
+
+  .lgpd_a {
+    color: $black-090a16;
+    font-weight: 700;
+  }
+
+  .lgpd_button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 1080px) {
+  .SearchCustom_opened {
+    display: block !important;
+    padding: 18px 0 0;
+  }
+  .SearchCustom_iconClose {
+    background: url(assets/images/svgs/open-icon-search-mobile.svg) no-repeat
+      center center;
+    display: block;
+    width: 21px;
+    height: 20px;
+    border: none;
+  }
+  .SearchCustom_iconOpen {
+    background: url(assets/images/svgs/close-icon-search-mobile.svg) no-repeat
+      center center;
+    display: block;
+    width: 21px;
+    height: 20px;
+    border: none;
+  }
+  .SearchCustom_iconOpen {
+    background: url(assets/images/svgs/close-icon-search-mobile.svg) no-repeat
+      center center;
+    display: block;
+    width: 21px;
+    height: 20px;
+    border: none;
+  }
+  .mainMenu_mobileHamburguer {
+    background: url(assets/images/svgs/icon-menu.svg) no-repeat center center;
+    display: block;
+    width: 26px;
+    height: 20px;
+    border: none;
+  }
+
+  .blur {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: $white-f0f4f7;
+    opacity: 0.5;
+    z-index: 9;
+  }
+  .mainMenu {
+    width: 90vw !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    background: #fff;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0 15px;
+  }
+  .mainMenuContainer {
+    display: flex;
+    padding: 0;
+    margin: 10px 0;
+    flex-direction: column;
+
+    @media (max-width: 1080px) {
+      width: 100%;
+    }
+  }
+
+  .mainMenuItem .subMenu {
+    max-height: 0px;
+    transition: max-height 0.5s ease-in-out;
+    overflow: hidden;
+    background: transparent;
+  }
+
+  .mainMenuItem .subMenuOpen {
+    max-height: 300px;
+    position: unset;
+    overflow: visible;
+
+    max-width: 320px;
+
+    @media (max-width: 1080px) {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  .mainMenuItemLink {
+    color: $white-f0f4f7 !important;
+    font-weight: 700 !important;
+    background: transparent;
+    border: none;
+  }
+
+  .mainMenuItem .subMenuContainerLinks {
+    align-items: flex-start;
+
+    .subMenuItem {
+      padding-left: 18px;
+    }
+  }
+
+  .mainMenu_mobileLoginListLinks {
+    list-style: none;
+  }
+  .mainMenu_mobileLoginLinks {
+    color: $black-231f20;
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0.6px;
+    line-height: 28px;
+    text-decoration: none;
+  }
+
+  .mainMenu_mobileLoginLinksLogout {
+    color: $white-f0f4f7;
+    font-family: $Montserrat;
+    font-size: 12px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.2px;
+    line-height: 21px;
+    text-align: left;
+  }
+}
+
+.PromoTimer {
+  width: 100%;
+  height: 70px;
+  background-color: #090a16;
+  display: flex;
+  align-items: center;
+}
+
+.PromoTimer_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  /* max-width: 1365px; */
+  width: calc(100% - 160px);
+
+  @media (max-width: 1360px) {
+    width: calc(100% - 100px);
+  }
+  margin: 0 auto;
+}
+
+.PromoTimer_title {
+  color: #f0f4f7;
+  font-family: 'Neuzeit Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2px;
+  line-height: 28px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.PromoTimer_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 260px;
+  height: 35px;
+  background-color: #f0f4f7;
+  transition: all 0.25s ease-in-out;
+  &:hover {
+    background-color: #090a16;
+  }
+
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.4px;
+  line-height: 45px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.PromoTimer_timer {
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: 22px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.PromoTimer_timerText,
+.PromoTimer_timerContainer {
+  display: flex;
+  align-items: center;
+  gap: 0 42px;
+  margin: 0;
+}
+
+.PromoTimer_timerSpan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  line-height: normal;
+  text-align: center;
+}
+
+.PromoTimer_timerStrong {
+  font-size: 28px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1.4px;
+  line-height: normal;
+  text-align: center;
+}
+.PromoTimer_timerB {
+  font-size: 36px;
+  letter-spacing: 1.8px;
+  line-height: normal;
+  text-align: center;
+  font-weight: 400;
+
+  position: relative;
+  bottom: 8px;
+}
+
+@media (max-width: 1080px) {
+  .PromoTimer_container {
+    flex-direction: column;
+  }
+  .PromoTimer_title {
+    font-size: 12px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1.2px;
+    line-height: 22px;
+    text-align: center;
+
+    margin: 0;
+  }
+  .PromoTimer_timerContainer {
+    gap: 0 25px;
+    display: flex;
+  }
+  .PromoTimer_timerStrong,
+  .PromoTimer_timerB {
+    font-size: 20px;
+    bottom: 0;
+  }
+  .PromoTimer_timerSpan {
+    font-size: 9px;
+  }
+  .PromoTimer {
+    height: 80px;
+  }
+}
+
+.MobileEffect_closed {
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  left: -200vw;
+  top: 0;
+  transition: all 0.25s ease-in-out;
+}
+
+.MobileEffect_opened {
+  opacity: 1;
+  visibility: visible;
+  left: 0;
+}
+
+.scrollHeader {
+  :global(.vtex-store-components-3-x-searchBarContainer)
+    :global(.vtex-styleguide-9-x-input) {
+    color: #fff;
+    font-family: $Montserrat;
+    font-size: 13px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 1.3px;
+    line-height: 8.31px;
+    text-align: left;
+    &::-webkit-input-placeholder {
+      color: $brown-b3a3a0;
+      font-family: $Montserrat;
+      font-size: 13px;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 1.3px;
+      line-height: 8.31px;
+      text-align: left;
+    }
+  }
+}

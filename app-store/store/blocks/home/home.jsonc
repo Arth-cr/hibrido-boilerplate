@@ -1,0 +1,221 @@
+{
+  "store.home": {
+    "blocks": [
+      "popup-newsletter",
+      "list-context.media-list#banner-home",
+      "flex-layout.row#sellers",
+      "slider-layout#sellers",
+      "flex-layout.row#best-seller",
+      "flex-layout.row#perfumes",
+      "flex-layout.row#barba-cabelo-bigode",
+      "products-card",
+      "influencers-carrossel",
+      "list-context.image-list#indique-e-ganhe",
+      "flex-layout.row#know-about",
+      "flex-layout.row#know-about-mobile"
+    ]
+  },
+  "popup-newsletter": {
+    "props": {
+      "img": "assets/images/home/popup-news-desk.png",
+      "imgSucess": "assets/images/home/popup-news-desk.png",
+      "text": "Inscreva-se e fique por dentro <br> das nossas novidades",
+      "successMessage": "E-mail cadastrado com sucesso!"
+    }
+  },
+  "flex-layout.row#sellers": {
+    "children": [
+      "flex-layout.col#sellers-secure-product",
+      "flex-layout.col#sellers-frete",
+      "flex-layout.col#sellers-express",
+      "flex-layout.col#sellers-trade"
+    ],
+    "props": {
+      "marginTop": "9",
+      "marginBottom": "9",
+      "colJustify": "center",
+      "horizontalAlign": "center",
+      "blockClass": "sellers-home"
+    }
+  },
+
+  "flex-layout.col#sellers-secure-product": {
+    "children": [
+      "image#sellers-secure-product",
+      "rich-text#sellers-secure-product",
+      "rich-text#sellers-secure-product-popup"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "preventVerticalStretch": true,
+      "blockClass": ["sellers-col", "sellers-secure-product"]
+    }
+  },
+  "image#sellers-secure-product": {
+    "props": {
+      "src": "assets/images/svgs/icon-secure-product-home.svg"
+    }
+  },
+  "rich-text#sellers-secure-product": {
+    "props": {
+      "text": "**COMPRA SEGURA** <br> privacidade e segurança",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers"
+    }
+  },
+  "rich-text#sellers-secure-product-popup": {
+    "props": {
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers-popup"
+    }
+  },
+  "flex-layout.col#sellers-frete": {
+    "children": [
+      "image#sellers-frete",
+      "rich-text#sellers-frete",
+      "rich-text#sellers-frete-popup"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "preventVerticalStretch": true,
+      "blockClass": ["sellers-col", "sellers-frete"]
+    }
+  },
+  "image#sellers-frete": {
+    "props": {
+      "src": "assets/images/svgs/icon-frete-home.svg"
+    }
+  },
+  "rich-text#sellers-frete": {
+    "props": {
+      "text": "**Frete Seguro** <br> para todo Brasil",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers"
+    }
+  },
+  "rich-text#sellers-frete-popup": {
+    "props": {
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers-popup"
+    }
+  },
+  "flex-layout.col#sellers-express": {
+    "children": [
+      "image#sellers-express",
+      "rich-text#sellers-express",
+      "rich-text#sellers-express-popup"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "preventVerticalStretch": true,
+      "blockClass": ["sellers-col", "sellers-express"]
+    }
+  },
+  "image#sellers-express": {
+    "props": {
+      "src": "assets/images/svgs/icon-express-home.svg"
+    }
+  },
+  "rich-text#sellers-express": {
+    "props": {
+      "text": "**Entrega expressa** <br> 48h úteis para SP capital",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers"
+    }
+  },
+  "rich-text#sellers-express-popup": {
+    "props": {
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers-popup"
+    }
+  },
+  "flex-layout.col#sellers-trade": {
+    "children": [
+      "image#sellers-trade",
+      "rich-text#sellers-trade",
+      "rich-text#sellers-trade-popup"
+    ],
+    "props": {
+      "horizontalAlign": "center",
+      "preventVerticalStretch": true,
+      "blockClass": ["sellers-col", "sellers-trade-info"]
+    }
+  },
+  "image#sellers-trade": {
+    "props": {
+      "src": "assets/images/svgs/icon-trade-home.svg"
+    }
+  },
+  "rich-text#sellers-trade": {
+    "props": {
+      "text": "**Devolução grátis** <br> sem complicações.",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers"
+    }
+  },
+  "rich-text#sellers-trade-popup": {
+    "props": {
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "blockClass": "sellers-popup"
+    }
+  },
+  "influencers-carrossel": {
+    "props": {
+      "active": true,
+      "influencer": [
+        {
+          "image": "assets/images/home/influencer_image-1.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-2.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-3.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-4.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-1.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-2.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-3.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        },
+        {
+          "image": "assets/images/home/influencer_image-4.png",
+          "name": "Nome do Influenciador",
+          "link": "#"
+        }
+      ]
+    }
+  }
+}

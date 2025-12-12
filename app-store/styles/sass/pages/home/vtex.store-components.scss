@@ -1,0 +1,64 @@
+.infoCardContainer--info-card-home {
+  max-width: 1365px;
+  margin: 0 auto 120px;
+
+  @media (max-width: 1080px) {
+    flex-direction: column-reverse;
+    display: flex;
+    position: relative;
+    margin: 0 auto 60px;
+  }
+}
+
+.infoCardHeadline--info-card-home {
+  color: $white-f0f4f7;
+  font-family: $Montserrat;
+  font-size: 28px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 2.8px;
+  line-height: 72px;
+  text-align: center;
+
+  text-transform: uppercase;
+
+  @media (max-width: 1080px) {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    font-size: 18px;
+  }
+}
+
+.infoCardSubhead--info-card-home {
+  max-width: 536px;
+  color: $black-231f20;
+  font-family: $Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.7px;
+  line-height: 20px;
+  text-align: left;
+
+  @media (max-width: 1080px) {
+    font-size: 12px;
+    max-width: 345px;
+  }
+}
+
+.infoCardImageContainer--info-card-home {
+  @media (max-width: 1080px) {
+    margin-top: 65px;
+  }
+}
+
+.infoCardCallActionContainer--info-card-home,
+.searchBarIcon--not-found-search--external-search {
+  display: none;
+}
+.autoCompleteOuterContainer--not-found-search {
+  :global(.vtex-input__suffix) {
+    padding: 0;
+  }
+}

@@ -1,0 +1,52 @@
+.menuContainer--footer-menu-links {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.submenuAccordion--footer {
+  .menuContainer--footer-menu-links {
+    display: flex;
+    align-items: initial;
+    flex-direction: column;
+
+    .styledLinkContainer--footer-menu-item {
+      margin-left: 1.5rem;
+      margin-right: 1.5rem;
+    }
+  }
+}
+
+.styledLinkContent--footer-menu-title {
+  color: $black-231f20;
+  font-family: $Montserrat;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.3px;
+  line-height: 22px;
+  text-align: center;
+
+  transition: all 0.25s ease-in-out;
+  &:hover {
+    color: #f0f4f7;
+    font-weight: 600;
+  }
+}
+
+.styledLinkContent--email {
+  cursor: default;
+}
+
+.styledLinkContent--footer-accordion-title {
+  color: $white-f0f4f7;
+  font-family: $Neuzeit;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.8px;
+  line-height: 28px;
+  text-align: center;
+
+  text-transform: uppercase;
+}

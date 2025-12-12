@@ -1,0 +1,37 @@
+// .quantitySelectorTitle {
+//   display: none;
+// }
+
+.quantitySelectorStepper {
+  display: flex;
+  align-items: center;
+
+  max-width: 122px;
+  height: 45px;
+  border-radius: 0px;
+  border: 1px solid $gray-d6dade;
+
+  :global(.vtex-numeric-stepper__plus-button),
+  :global(.vtex-numeric-stepper__minus-button),
+  :global(.vtex-numeric-stepper__input) {
+    border: none;
+    background: transparent !important;
+    width: 36px;
+  }
+
+  :global(.vtex-numeric-stepper__minus-button__text),
+  :global(.vtex-numeric-stepper__plus-button__text) {
+    font-size: 22px;
+    font-weight: 400;
+    color: $gray-d6dade;
+  }
+  :global(.vtex-numeric-stepper__input) {
+    color: #000000;
+    font-family: $Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 1.4px;
+    text-align: center;
+  }
+}

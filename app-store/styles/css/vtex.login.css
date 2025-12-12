@@ -1,0 +1,327 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+@import url("//db.onlinewebfonts.com/c/180ca1285125dca23ad9e2112675649c?family=Neuzeit+Grotesk");
+/* Grid breakpoints */
+.options,
+.loading {
+  width: 320px;
+  background: #fff;
+}
+.options :global(.vtex__icon-spinner),
+.loading :global(.vtex__icon-spinner) {
+  color: #f0f4f7;
+}
+
+.optionsList {
+  margin: 15px 0 0;
+}
+
+.formTitle {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 0.6px;
+  line-height: 24px;
+  text-align: center;
+  color: #231f20;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+  align-items: center;
+}
+.formTitle::before {
+  content: "Entrar";
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.8px;
+  line-height: 32px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.accessCodeOptionBtn :global(.vtex-button) {
+  border-radius: 0;
+  border: 1px solid #f0f4f7;
+  background: #fff;
+  transition: all 0.5s ease-in-out;
+}
+.accessCodeOptionBtn :global(.vtex-button) :global(.vtex-button__label) {
+  font-size: 0;
+  padding: 0;
+}
+.accessCodeOptionBtn :global(.vtex-button) :global(.vtex-button__label)::before {
+  content: "";
+  display: block;
+  background: url(assets/images/svgs/icon-contato-login.svg) no-repeat center center;
+  width: 19px;
+  height: 13px;
+  background-size: contain;
+  margin-right: 15px;
+}
+.accessCodeOptionBtn :global(.vtex-button) :global(.vtex-button__label)::after {
+  content: "Entrar Apenas com e-mail";
+  text-align: center;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.2px;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+.accessCodeOptionBtn:hover :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #f0f4f7;
+}
+.accessCodeOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::after {
+  color: #fff;
+}
+.accessCodeOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::before {
+  filter: brightness(0) invert(1);
+}
+
+.emailPasswordOptionBtn :global(.vtex-button) {
+  border-radius: 0;
+  border: 1px solid #f0f4f7;
+  background: #fff;
+  transition: all 0.5s ease-in-out;
+}
+.emailPasswordOptionBtn :global(.vtex-button) :global(.vtex-button__label) {
+  font-size: 0;
+  padding: 0;
+}
+.emailPasswordOptionBtn :global(.vtex-button) :global(.vtex-button__label)::before {
+  content: "";
+  display: block;
+  background: url(assets/images/svgs/icon-email-e-senha-login.svg) no-repeat center center;
+  width: 19px;
+  height: 19px;
+  background-size: contain;
+  margin-right: 15px;
+}
+.emailPasswordOptionBtn :global(.vtex-button) :global(.vtex-button__label)::after {
+  content: "Entrar com E-mail e senha";
+  text-align: center;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.2px;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+.emailPasswordOptionBtn:hover :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #f0f4f7;
+}
+.emailPasswordOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::after {
+  color: #fff;
+}
+.emailPasswordOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::before {
+  filter: brightness(0) invert(1);
+}
+
+.googleOptionBtn :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #fff;
+  transition: all 0.5s ease-in-out;
+}
+.googleOptionBtn :global(.vtex-button) :global(.vtex-button__label) .oauthLabel {
+  font-size: 0;
+}
+.googleOptionBtn :global(.vtex-button) :global(.vtex-button__label)::before {
+  content: "Google";
+  text-align: center;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.2px;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+.googleOptionBtn:hover :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #f0f4f7;
+}
+.googleOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::after {
+  color: #fff;
+}
+.googleOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::before {
+  filter: brightness(0) invert(1);
+}
+
+.facebookOptionBtn :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #fff;
+  transition: all 0.5s ease-in-out;
+}
+.facebookOptionBtn :global(.vtex-button) :global(.vtex-button__label) .oauthLabel {
+  font-size: 0;
+}
+.facebookOptionBtn :global(.vtex-button) :global(.vtex-button__label)::before {
+  content: "Facebook";
+  text-align: center;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2.2px;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+.facebookOptionBtn:hover :global(.vtex-button) {
+  border: 1px solid #f0f4f7;
+  background: #f0f4f7;
+}
+.facebookOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::after {
+  color: #fff;
+}
+.facebookOptionBtn:hover :global(.vtex-button) :global(.vtex-button__label)::before {
+  filter: brightness(0) invert(1);
+}
+
+.content--emailVerification,
+.content--codeConfirmation,
+.content--emailAndPassword,
+.content--beginCreatePass {
+  width: 345px;
+  background: #fff;
+  position: relative;
+}
+.content--emailVerification .contentFormVisible,
+.content--codeConfirmation .contentFormVisible,
+.content--emailAndPassword .contentFormVisible,
+.content--beginCreatePass .contentFormVisible {
+  width: 100%;
+}
+.content--emailVerification :global(.vtex-input-prefix__group),
+.content--codeConfirmation :global(.vtex-input-prefix__group),
+.content--emailAndPassword :global(.vtex-input-prefix__group),
+.content--beginCreatePass :global(.vtex-input-prefix__group) {
+  border: none;
+  border-radius: 0;
+}
+.content--emailVerification :global(.vtex-input-prefix__group) :global(.vtex-input__suffix),
+.content--codeConfirmation :global(.vtex-input-prefix__group) :global(.vtex-input__suffix),
+.content--emailAndPassword :global(.vtex-input-prefix__group) :global(.vtex-input__suffix),
+.content--beginCreatePass :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) {
+  position: absolute;
+  padding: 0;
+  right: 12px;
+  top: 12px;
+}
+.content--emailVerification :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input),
+.content--codeConfirmation :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input),
+.content--emailAndPassword :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input),
+.content--beginCreatePass :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input) {
+  border-radius: 0;
+  border: none;
+  color: #b3a3a0;
+  background: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 8.31px;
+  letter-spacing: 0.55px;
+}
+.content--emailVerification :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input):focus,
+.content--codeConfirmation :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input):focus,
+.content--emailAndPassword :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input):focus,
+.content--beginCreatePass :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input):focus {
+  border-color: #f0f4f7;
+  color: #231f20;
+}
+.content--emailVerification :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input)::placeholder,
+.content--codeConfirmation :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input)::placeholder,
+.content--emailAndPassword :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input)::placeholder,
+.content--beginCreatePass :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input)::placeholder {
+  color: #b3a3a0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1.2px;
+  line-height: 8.31px;
+  letter-spacing: 0.55px;
+}
+.content--emailVerification .backButton :global(.vtex-button),
+.content--emailVerification .sendButton :global(.vtex-button),
+.content--codeConfirmation .backButton :global(.vtex-button),
+.content--codeConfirmation .sendButton :global(.vtex-button),
+.content--emailAndPassword .backButton :global(.vtex-button),
+.content--emailAndPassword .sendButton :global(.vtex-button),
+.content--beginCreatePass .backButton :global(.vtex-button),
+.content--beginCreatePass .sendButton :global(.vtex-button) {
+  background: none !important;
+  border: none;
+}
+.content--emailVerification .backButton :global(.vtex-button) :global(.vtex-button__label),
+.content--emailVerification .sendButton :global(.vtex-button) :global(.vtex-button__label),
+.content--codeConfirmation .backButton :global(.vtex-button) :global(.vtex-button__label),
+.content--codeConfirmation .sendButton :global(.vtex-button) :global(.vtex-button__label),
+.content--emailAndPassword .backButton :global(.vtex-button) :global(.vtex-button__label),
+.content--emailAndPassword .sendButton :global(.vtex-button) :global(.vtex-button__label),
+.content--beginCreatePass .backButton :global(.vtex-button) :global(.vtex-button__label),
+.content--beginCreatePass .sendButton :global(.vtex-button) :global(.vtex-button__label) {
+  padding: 0;
+}
+.content--emailVerification .backButton :global(.vtex-button) .arrowBackIcon,
+.content--emailVerification .sendButton :global(.vtex-button) .arrowBackIcon,
+.content--codeConfirmation .backButton :global(.vtex-button) .arrowBackIcon,
+.content--codeConfirmation .sendButton :global(.vtex-button) .arrowBackIcon,
+.content--emailAndPassword .backButton :global(.vtex-button) .arrowBackIcon,
+.content--emailAndPassword .sendButton :global(.vtex-button) .arrowBackIcon,
+.content--beginCreatePass .backButton :global(.vtex-button) .arrowBackIcon,
+.content--beginCreatePass .sendButton :global(.vtex-button) .arrowBackIcon {
+  display: none;
+}
+.content--emailVerification .sendButton :global(.vtex-button__label),
+.content--codeConfirmation .sendButton :global(.vtex-button__label),
+.content--emailAndPassword .sendButton :global(.vtex-button__label),
+.content--beginCreatePass .sendButton :global(.vtex-button__label) {
+  text-align: right;
+  color: #f0f4f7;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 1.1px;
+  line-height: 16.81px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-transform: none;
+}
+.content--emailVerification .sendButton :global(.vtex-button__label)::after,
+.content--codeConfirmation .sendButton :global(.vtex-button__label)::after,
+.content--emailAndPassword .sendButton :global(.vtex-button__label)::after,
+.content--beginCreatePass .sendButton :global(.vtex-button__label)::after {
+  content: "Confirmar";
+}
+
+.content--codeConfirmation .sendButton :global(.vtex-button__label)::after {
+  content: "Enviar";
+}
+
+.formFooter {
+  border: none;
+}
+
+.forgotPasswordLink,
+.dontHaveAccount {
+  font: normal normal 300 12px/24px "Montserrat", sans-serif;
+  letter-spacing: 0.6px;
+  color: #b3a3a0;
+}

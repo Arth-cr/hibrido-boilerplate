@@ -1,0 +1,103 @@
+{
+  "flex-layout.row#header__buttons": {
+    "children": [
+      "logo#desktop",
+      "custom-main-menu",
+      "flex-layout.col#header__links"
+    ],
+    "props": {
+      "blockClass": ["max-container", "header_buttonsContainer"],
+      "colSizing": "auto"
+    }
+  },
+  "custom-main-menu": {
+    "props": {
+      "customLinks": [
+        {
+          "name": "Lançamento",
+          "href": "/lancamento",
+          "order": 1,
+          "hasChildren": false
+        },
+        {
+          "name": "Perfumaria",
+          "href": "/perfumaria",
+          "order": 2,
+          "hasChildren": false
+        },
+        {
+          "name": "Barba e Cabelo",
+          "href": "/barba-e-cabelo",
+          "order": 3,
+          "hasChildren": false
+        },
+        {
+          "name": "Acessórios",
+          "href": "/acessorios",
+          "order": 4,
+          "hasChildren": false
+        },
+        {
+          "name": "Kits",
+          "href": "/kits",
+          "order": 5,
+          "hasChildren": false
+        },
+        {
+          "name": "Indique e ganhe",
+          "href": "/indique-e-ganhe",
+          "order": 6,
+          "hasChildren": false
+        }
+      ]
+    }
+  },
+  "logo#desktop": {
+    "props": {
+      "title": "Gustavo Lima",
+      "href": "/",
+      "url": "assets/images/svgs/logo.svg",
+      "width": 100,
+      "height": 34
+    }
+  },
+  "flex-layout.col#header__links": {
+    "children": ["search-bar", "login-button", "minicart.v2"],
+    "props": {
+      "blockClass": "header__links"
+    }
+  },
+  "flex-layout.row#header__buttons-mobile": {
+    "children": [
+      "custom-main-menu",
+      "logo#desktop",
+      "flex-layout.col#header__links-mobile",
+      "search-bar#mobile"
+    ],
+    "props": {
+      "blockClass": ["max-container", "header_buttonsContainer"],
+      "colSizing": "auto"
+    }
+  },
+  "flex-layout.col#header__links-mobile": {
+    "children": ["search-button", "minicart.v2"],
+    "props": {
+      "blockClass": "header__links"
+    }
+  },
+  "search-bar": {
+    "props": {
+      "openAutocompleteOnFocus": true,
+      "placeholder": "Digite a sua busca"
+    }
+  },
+  "search-bar#mobile": {
+    "props": {
+      "openAutocompleteOnFocus": true,
+      "placeholder": "Digite a sua busca"
+    }
+  },
+  "autocomplete-result-list.v2": {
+    "blocks": ["product-summary.shelf#default"]
+  }
+}

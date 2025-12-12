@@ -1,0 +1,17 @@
+/* Colors */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+/* Grid breakpoints */
+.mainMenu {
+  display: flex;
+}
+
+.mainMenuItem {
+  order: 0;
+  list-style: none;
+}
+
+.mainMenuItemLink {
+  color: #ef4c7e;
+}

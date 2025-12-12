@@ -1,0 +1,124 @@
+{
+  "helmet": {
+    "component": "HeadHelmet"
+  },
+  "custom-styles": {
+    "component": "CustomStyles"
+  },
+  "cookie-lgpd": {
+    "component": "CookieScript"
+  },
+  "custom-main-menu": {
+    "component": "MainMenu",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/MainMenu"
+    }
+  },
+  "tip-banner": {
+    "component": "TipBanner",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/TipBanner"
+    }
+  },
+  "tip-benefits": {
+    "component": "TipBenefits",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/TipBenefits"
+    }
+  },
+  "login-button": {
+    "component": "LoginButton"
+  },
+  "promo-timer": {
+    "component": "PromoTimer",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/PromoTimer"
+    }
+  },
+  "search-button": {
+    "component": "SearchButton"
+  },
+  "minicart-button": {
+    "component": "MinicartButton"
+  },
+  "minicart-header": {
+    "component": "MinicartHeader"
+  },
+  "minicart-footer": {
+    "component": "MinicartFooter",
+    "composition": "children"
+  },
+  "shipping-discount-loader": {
+    "component": "ShippingDiscountLoader",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/ShippingDiscountLoader"
+    }
+  },
+  "products-card": {
+    "component": "ProductsCard",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/ProductsCard"
+    }
+  },
+  "newsletter-footer": {
+    "render": "server",
+    "component": "NewsletterFooter",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/NewsletterFooter"
+    }
+  },
+  "popup-newsletter": {
+    "component": "PopupNewsletter",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/PopupNewsletter"
+    }
+  },
+  "shelf-benefits": {
+    "component": "ShelfBenefitsIcons"
+  },
+  "collapsible-infos": {
+    "component": "CollapsibleInfos"
+  },
+  "double-product-images": {
+    "component": "ProductImages"
+  },
+  "product-benefit-icon": {
+    "component": "ProductBenefitsIcons"
+  },
+  "product-card-description": {
+    "component": "ProductsCardDescription",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/ProductsCardDescription"
+    }
+  },
+  "shelf-discount": {
+    "component": "ShelfDiscount"
+  },
+  "institucional-nav": {
+    "component": "InstitucionalNav",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/InstitucionalNav"
+    }
+  },
+  "minicart-close-button": {
+    "component": "MinicartCloseButton"
+  },
+  "shelf-image": {
+    "component": "ShelfImage"
+  },
+  "influencers-carrossel": {
+    "component": "InfluencersCarrossel",
+    "content": {
+      "$ref": "app:hibrido.adventures-custom#/definitions/InfluencersCarrossel"
+    }
+  },
+  "not-found-search-button": {
+    "component": "NotFoundSearchButton"
+  },
+  "ajuda-form": {
+    "component": "AjudaForm"
+  },
+  "store-locator": {
+    "component": "StoreLocator"
+  }
+}
